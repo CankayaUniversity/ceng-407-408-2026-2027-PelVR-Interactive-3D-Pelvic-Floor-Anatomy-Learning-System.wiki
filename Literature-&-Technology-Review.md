@@ -120,35 +120,66 @@ The next steps are to build the 3D model with expert review, develop the interac
 
 # 8. References
 
-[1] A. Cardoso. n.d. Anatomofisiologia do trabalho de parto: Parte I – Anatomia materna; Parte IV – Processos maternos. Lecture notes (in Portuguese).
-[2] K.-C. Lien, B. Mooney, J. O. L. DeLancey, and J. A. Ashton-Miller. 2004. Levator ani muscle stretch induced by simulated vaginal birth. Obstetrics & Gynecology 103, 1 (2004), 31–40.[ https://doi.org/10.1097/01.AOG.0000109207.22354.65](https://doi.org/10.1097/01.AOG.0000109207.22354.65)
-[3] M. Estai and S. Bunt. 2016. Best teaching practices in anatomy education: A critical review. Annals of Anatomy 208 (2016), 151–157.[ https://doi.org/10.1016/j.aanat.2016.02.010](https://doi.org/10.1016/j.aanat.2016.02.010)
-[4] B. Wainman, L. Wolak, G. Pukas, E. Zheng, and G. R. Norman. 2018. The superiority of three-dimensional physical models to two-dimensional computer presentations in anatomy learning. Anatomical Sciences Education 11, 6 (2018), 531–541.[ https://doi.org/10.1002/ase.1779](https://doi.org/10.1002/ase.1779)
-[5] B. Wainman, G. Pukas, L. Wolak, S. Mohanraj, J. Lamb, and G. R. Norman. 2020. The critical role of stereopsis in virtual and mixed reality learning environments. Anatomical Sciences Education 13, 3 (2020), 401–412.[ https://doi.org/10.1002/ase.1928](https://doi.org/10.1002/ase.1928)
-[6] C. Moro, Z. Štromberga, A. Raikos, and A. Stirling. 2017. The effectiveness of virtual and augmented reality in health sciences and medical anatomy. Anatomical Sciences Education 10, 6 (2017), 549–559.[ https://doi.org/10.1002/ase.1696](https://doi.org/10.1002/ase.1696)
-[7] J. Zhao, X. Xu, H. Jiang, and Y. Ding. 2020. The effectiveness of virtual reality-based technology on anatomy teaching: A meta-analysis of randomized controlled studies. BMC Medical Education 20 (2020), Article 127.[ https://doi.org/10.1186/s12909-020-1994-z](https://doi.org/10.1186/s12909-020-1994-z)
-[8] B. M. Kyaw et al. 2019. Virtual reality for health professions education: Systematic review and meta-analysis by the Digital Health Education Collaboration. Journal of Medical Internet Research 21, 1 (2019), Article e12959.[ https://doi.org/10.2196/12959](https://doi.org/10.2196/12959)
-[9] A. Sergovich, M. Johnson, and T. D. Wilson. 2010. Explorable three-dimensional digital model of the female pelvis, pelvic contents, and perineum for anatomical education. Anatomical Sciences Education 3, 3 (2010), 127–133.[ https://doi.org/10.1002/ase.135](https://doi.org/10.1002/ase.135)
-[10] J. Radianti, T. A. Majchrzak, J. Fromm, and I. Wohlgenannt. 2020. A systematic review of immersive virtual reality applications for higher education: Design elements, lessons learned, and research agenda. Computers & Education 147 (2020), Article 103778.[ https://doi.org/10.1016/j.compedu.2019.103778](https://doi.org/10.1016/j.compedu.2019.103778)
-[11] L. Jensen and F. Konradsen. 2018. A review of the use of virtual reality head-mounted displays in education and training. Education and Information Technologies 23, 4 (2018), 1515–1529.[ https://doi.org/10.1007/s10639-017-9676-0](https://doi.org/10.1007/s10639-017-9676-0)
-[12] R. Kurul, M. N. Ögün, A. Neriman Narin, Ş. Avci, and B. Yazgan. 2020. An alternative method for anatomy training: Immersive virtual reality. Anatomical Sciences Education 13, 5 (2020), 648–656.[ https://doi.org/10.1002/ase.1959](https://doi.org/10.1002/ase.1959)
-[13] G. Makransky, T. S. Terkildsen, and R. E. Mayer. 2019. Adding immersive virtual reality to a science lab simulation causes more presence but less learning. Learning and Instruction 60 (2019), 225–236.[ https://doi.org/10.1016/j.learninstruc.2017.12.007](https://doi.org/10.1016/j.learninstruc.2017.12.007)
-[14] K. Aasekjær, B. Bjørnås, H. K. Skivenes, and E. S. Vik. 2024. Immersive virtual reality (VR) when learning anatomy in midwifery education: A pre-post pilot study. European Journal of Midwifery 8 (2024), Article 48.[ https://doi.org/10.18332/ejm/191364](https://doi.org/10.18332/ejm/191364)
-[15] J. J. LaViola Jr. 2000. A discussion of cybersickness in virtual environments. ACM SIGCHI Bulletin 32, 1 (2000), 47–56.[ https://doi.org/10.1145/333329.333344](https://doi.org/10.1145/333329.333344)
-[16] Unity Technologies. n.d. Unity User Manual. Unity Documentation. Accessed: November 14, 2026.[ https://docs.unity3d.com/Manual/index.html](https://docs.unity3d.com/Manual/index.html)
-[17] Unity Technologies. n.d. XR Interaction Toolkit. Unity Documentation. Accessed: November 14, 2026.[ https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@3.6/manual/index.html](https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@3.6/manual/index.html)
-[18] N. Mitsuhashi, K. Fujieda, T. Tamura, S. Kawamoto, T. Takagi, and K. Okubo. 2009. BodyParts3D: 3D structure database for anatomical concepts. Nucleic Acids Research 37, Database Issue (2009), D782–D785.[ https://doi.org/10.1093/nar/gkn613](https://doi.org/10.1093/nar/gkn613)
-[19] Z-Anatomy. n.d. Models of human anatomy. Open-source 3D anatomical atlas. GitHub, CC BY-SA 4.0 license. Accessed: November 14, 2026.[ https://github.com/Z-Anatomy/Models-of-human-anatomy](https://github.com/Z-Anatomy/Models-of-human-anatomy)
-[20] S. Freeman et al. 2014. Active learning increases student performance in science, engineering, and mathematics. Proceedings of the National Academy of Sciences of the United States of America 111, 23 (2014), 8410–8415.[ https://doi.org/10.1073/pnas.1319030111](https://doi.org/10.1073/pnas.1319030111)
-[21] S. Deterding, D. Dixon, R. Khaled, and L. Nacke. 2011. From game design elements to gamefulness: Defining ‘gamification’. Proceedings of the 15th International Academic MindTrek Conference (2011), 9–15.[ https://doi.org/10.1145/2181037.2181040](https://doi.org/10.1145/2181037.2181040)
-[22] E. Kasneci et al. 2023. ChatGPT for good? On opportunities and challenges of large language models for education. Learning and Individual Differences 103 (2023), Article 102274.[ https://doi.org/10.1016/j.lindif.2023.102274](https://doi.org/10.1016/j.lindif.2023.102274)
-[23] Z. Ji et al. 2023. Survey of hallucination in natural language generation. ACM Computing Surveys 55, 12 (2023), Article 248.[ https://doi.org/10.1145/3571730](https://doi.org/10.1145/3571730)
-[24] P. Lewis et al. 2020. Retrieval-augmented generation for knowledge-intensive NLP tasks. Advances in Neural Information Processing Systems (NeurIPS) 33 (2020), 9459–9474.
-[25] G. Ryan, S. Callaghan, A. Rafferty, J. Murphy, M. Higgins, T. Barry, E. Mangina, L. Carroll, and F. McAuliffe. 2022. Virtual reality in midwifery education: A mixed methods study to assess learning and understanding. Nurse Education Today 119 (2022), Article 105573. Published online: September 21, 2022. PMID: 36206631.[ https://doi.org/10.1016/j.nedt.2022.105573](https://doi.org/10.1016/j.nedt.2022.105573)
-[26] H. Dobson, R. Pearl, C. Orsay, M. Rasmussen, R. Evenhouse, Z. Ai, G. Blew, F. Dech, M. Edison, J. Silverstein, and H. Abcarian. 2003. Virtual Reality: New Method of Teaching Anorectal and Pelvic Floor Anatomy. Diseases of the Colon & Rectum 46, 3 (2003), 349–352.[ https://doi.org/10.1007/s10350-004-6554-9](https://doi.org/10.1007/s10350-004-6554-9)
-[27] A. Pereda-Nuñez et al. 2023. Pelvic+ anatomy: A new interactive pelvic anatomy model. Prospective randomized control trial with first-year midwife residents. Anatomical Sciences Education 16, 5 (2023), 843–857.[ https://doi.org/10.1002/ase.2304](https://doi.org/10.1002/ase.2304)
-[28] M. Welfare, S. Crowther, L. Chapman, and J. Frost. 2026. Exploring virtual reality in undergraduate midwifery education: A qualitative systematic review. Collegian (2026).[ https://doi.org/10.1016/j.colegn.2026.03.007](https://doi.org/10.1016/j.colegn.2026.03.007)
-[29] 3D Organon. 2025. 3D Organon XR Anatomy for Standalone and PC VR: User Manual v2.0. Medis Media Pty Ltd. Accessed: November 15, 2026.[ https://3dorganon.com/wp-content/uploads/2025/02/User-manual-3D-Organon-XR-Anatomy-for-Standalone-and-PC-VR.pdf](https://3dorganon.com/wp-content/uploads/2025/02/User-manual-3D-Organon-XR-Anatomy-for-Standalone-and-PC-VR.pdf)
-[30] 3D Organon. n.d. 3D Organon XR | Standard. 3D Organon Store. Accessed: November 15, 2026.[ https://store.3dorganon.com/en/enterprise/63-50-3d-organon-xr-standard.html](https://store.3dorganon.com/en/enterprise/63-50-3d-organon-xr-standard.html)
-[31] J. Lilly. 2022. 3D Organon VR Anatomy (resource review). Journal of the Medical Library Association 110, 2 (2022), 276–278.[ https://doi.org/10.5195/jmla.2022.1341](https://doi.org/10.5195/jmla.2022.1341)
-[32] 3D Organon. n.d. 3D Organon XR (Enterprise Edition). Steam. Accessed: November 15, 2026.[ https://store.steampowered.com/app/1081730](https://store.steampowered.com/app/1081730)
+[1] A. Cardoso. n.d. *Anatomofisiologia do trabalho de parto: Parte I – Anatomia materna; Parte IV – Processos maternos*. Lecture notes (in Portuguese).
+
+[2] K.-C. Lien, B. Mooney, J. O. L. DeLancey, and J. A. Ashton-Miller. 2004. Levator ani muscle stretch induced by simulated vaginal birth. *Obstetrics & Gynecology* 103, 1 (2004), 31–40. https://doi.org/10.1097/01.AOG.0000109207.22354.65
+
+[3] M. Estai and S. Bunt. 2016. Best teaching practices in anatomy education: A critical review. *Annals of Anatomy* 208 (2016), 151–157. https://doi.org/10.1016/j.aanat.2016.02.010
+
+[4] B. Wainman, L. Wolak, G. Pukas, E. Zheng, and G. R. Norman. 2018. The superiority of three-dimensional physical models to two-dimensional computer presentations in anatomy learning. *Anatomical Sciences Education* 11, 6 (2018), 531–541. https://doi.org/10.1002/ase.1779
+
+[5] B. Wainman, G. Pukas, L. Wolak, S. Mohanraj, J. Lamb, and G. R. Norman. 2020. The critical role of stereopsis in virtual and mixed reality learning environments. *Anatomical Sciences Education* 13, 3 (2020), 401–412. https://doi.org/10.1002/ase.1928
+
+[6] C. Moro, Z. Štromberga, A. Raikos, and A. Stirling. 2017. The effectiveness of virtual and augmented reality in health sciences and medical anatomy. *Anatomical Sciences Education* 10, 6 (2017), 549–559. https://doi.org/10.1002/ase.1696
+
+[7] J. Zhao, X. Xu, H. Jiang, and Y. Ding. 2020. The effectiveness of virtual reality-based technology on anatomy teaching: A meta-analysis of randomized controlled studies. *BMC Medical Education* 20 (2020), Article 127. https://doi.org/10.1186/s12909-020-1994-z
+
+[8] B. M. Kyaw et al. 2019. Virtual reality for health professions education: Systematic review and meta-analysis by the Digital Health Education Collaboration. *Journal of Medical Internet Research* 21, 1 (2019), Article e12959. https://doi.org/10.2196/12959
+
+[9] A. Sergovich, M. Johnson, and T. D. Wilson. 2010. Explorable three-dimensional digital model of the female pelvis, pelvic contents, and perineum for anatomical education. *Anatomical Sciences Education* 3, 3 (2010), 127–133. https://doi.org/10.1002/ase.135
+
+[10] J. Radianti, T. A. Majchrzak, J. Fromm, and I. Wohlgenannt. 2020. A systematic review of immersive virtual reality applications for higher education: Design elements, lessons learned, and research agenda. *Computers & Education* 147 (2020), Article 103778. https://doi.org/10.1016/j.compedu.2019.103778
+
+[11] L. Jensen and F. Konradsen. 2018. A review of the use of virtual reality head-mounted displays in education and training. *Education and Information Technologies* 23, 4 (2018), 1515–1529. https://doi.org/10.1007/s10639-017-9676-0
+
+[12] R. Kurul, M. N. Ögün, A. Neriman Narin, Ş. Avci, and B. Yazgan. 2020. An alternative method for anatomy training: Immersive virtual reality. *Anatomical Sciences Education* 13, 5 (2020), 648–656. https://doi.org/10.1002/ase.1959
+
+[13] G. Makransky, T. S. Terkildsen, and R. E. Mayer. 2019. Adding immersive virtual reality to a science lab simulation causes more presence but less learning. *Learning and Instruction* 60 (2019), 225–236. https://doi.org/10.1016/j.learninstruc.2017.12.007
+
+[14] K. Aasekjær, B. Bjørnås, H. K. Skivenes, and E. S. Vik. 2024. Immersive virtual reality (VR) when learning anatomy in midwifery education: A pre-post pilot study. *European Journal of Midwifery* 8 (2024), Article 48. https://doi.org/10.18332/ejm/191364
+
+[15] J. J. LaViola Jr. 2000. A discussion of cybersickness in virtual environments. *ACM SIGCHI Bulletin* 32, 1 (2000), 47–56. https://doi.org/10.1145/333329.333344
+
+[16] Unity Technologies. n.d. *Unity User Manual*. Unity Documentation. Accessed: November 14, 2026. https://docs.unity3d.com/Manual/index.html
+
+[17] Unity Technologies. n.d. *XR Interaction Toolkit*. Unity Documentation. Accessed: November 14, 2026. https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@3.6/manual/index.html
+
+[18] N. Mitsuhashi, K. Fujieda, T. Tamura, S. Kawamoto, T. Takagi, and K. Okubo. 2009. BodyParts3D: 3D structure database for anatomical concepts. *Nucleic Acids Research* 37, Database Issue (2009), D782–D785. https://doi.org/10.1093/nar/gkn613
+
+[19] Z-Anatomy. n.d. *Models of human anatomy*. Open-source 3D anatomical atlas. GitHub, CC BY-SA 4.0 license. Accessed: November 14, 2026. https://github.com/Z-Anatomy/Models-of-human-anatomy
+
+[20] S. Freeman et al. 2014. Active learning increases student performance in science, engineering, and mathematics. *Proceedings of the National Academy of Sciences of the United States of America* 111, 23 (2014), 8410–8415. https://doi.org/10.1073/pnas.1319030111
+
+[21] S. Deterding, D. Dixon, R. Khaled, and L. Nacke. 2011. From game design elements to gamefulness: Defining ‘gamification’. *Proceedings of the 15th International Academic MindTrek Conference* (2011), 9–15. https://doi.org/10.1145/2181037.2181040
+
+[22] E. Kasneci et al. 2023. ChatGPT for good? On opportunities and challenges of large language models for education. *Learning and Individual Differences* 103 (2023), Article 102274. https://doi.org/10.1016/j.lindif.2023.102274
+
+[23] Z. Ji et al. 2023. Survey of hallucination in natural language generation. *ACM Computing Surveys* 55, 12 (2023), Article 248. https://doi.org/10.1145/3571730
+
+[24] P. Lewis et al. 2020. Retrieval-augmented generation for knowledge-intensive NLP tasks. *Advances in Neural Information Processing Systems (NeurIPS)* 33 (2020), 9459–9474.
+
+[25] G. Ryan, S. Callaghan, A. Rafferty, J. Murphy, M. Higgins, T. Barry, E. Mangina, L. Carroll, and F. McAuliffe. 2022. Virtual reality in midwifery education: A mixed methods study to assess learning and understanding. *Nurse Education Today* 119 (2022), Article 105573. Published online: September 21, 2022. PMID: 36206631. https://doi.org/10.1016/j.nedt.2022.105573
+
+[26] H. Dobson, R. Pearl, C. Orsay, M. Rasmussen, R. Evenhouse, Z. Ai, G. Blew, F. Dech, M. Edison, J. Silverstein, and H. Abcarian. 2003. Virtual Reality: New Method of Teaching Anorectal and Pelvic Floor Anatomy. *Diseases of the Colon & Rectum* 46, 3 (2003), 349–352. https://doi.org/10.1007/s10350-004-6554-9
+
+[27] A. Pereda-Nuñez et al. 2023. Pelvic+ anatomy: A new interactive pelvic anatomy model. Prospective randomized control trial with first-year midwife residents. *Anatomical Sciences Education* 16, 5 (2023), 843–857. https://doi.org/10.1002/ase.2304
+
+[28] M. Welfare, S. Crowther, L. Chapman, and J. Frost. 2026. Exploring virtual reality in undergraduate midwifery education: A qualitative systematic review. *Collegian* (2026). https://doi.org/10.1016/j.colegn.2026.03.007
+
+[29] 3D Organon. 2025. *3D Organon XR Anatomy for Standalone and PC VR: User Manual v2.0*. Medis Media Pty Ltd. Accessed: November 15, 2026. https://3dorganon.com/wp-content/uploads/2025/02/User-manual-3D-Organon-XR-Anatomy-for-Standalone-and-PC-VR.pdf
+
+[30] 3D Organon. n.d. *3D Organon XR | Standard*. 3D Organon Store. Accessed: November 15, 2026. https://store.3dorganon.com/en/enterprise/63-50-3d-organon-xr-standard.html
+
+[31] J. Lilly. 2022. 3D Organon VR Anatomy (resource review). *Journal of the Medical Library Association* 110, 2 (2022), 276–278. https://doi.org/10.5195/jmla.2022.1341
+
+[32] 3D Organon. n.d. *3D Organon XR (Enterprise Edition)*. Steam. Accessed: November 15, 2026. https://store.steampowered.com/app/1081730
