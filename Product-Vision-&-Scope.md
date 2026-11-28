@@ -98,9 +98,169 @@ Anatomical terminology will provided in Turkish, English, Latin and Portuguese. 
 
 ## 5.1. Student User Stories
 
-
 ## 5.2. Instructor User Stories
 
+
+### **US-S01 – Virtual Environment Navigation**
+
+
+### **US-S02 – 3D Pelvic Model Exploration**
+**Role:** Student
+
+**Goal:** Examining the 3D pelvic model from different angles
+
+**Benefit:** Understanding the shapes, locations and spatial relationships of anatomical structures
+
+**Priority:** Must-Have
+
+**Acceptance Criteria:**
+* AC1: Student should be able to access the 3D pelvic model in the anatomy laboratory.
+* AC2: Student should be able to examine the model by rotating it
+* AC3: Student should be able to examine the model more closely by zooming in and out.
+
+### US-S03 – Anatomical Layer Visibility
+
+**Role:** Student
+
+**Goal:** Showing and hiding individual the anatomical layers in the 3D pelvic model
+
+**Benefit:** Examining the anatomical structures located under or behind other structures. Understanding the relationships between the layers
+
+**Priority:** Must-have
+
+**Acceptance Criteria:**
+* AC1: Students should be able to access the visibility controls of the anatomical layers.
+* AC2: Students should be able to display or hide anatomical layers independently of the other layers.
+* AC3: Students should be able to make hidden layers visible without restart.
+
+### US-S04 – Anatomical Structure Selection
+
+**Role:** Student
+
+**Goal:** Selecting the anatomical structures individually on the 3D pelvic model
+
+**Benefit:** Distinguishing specific anatomical structures from others and examining them
+
+**Priority:** Must-have
+
+**Acceptance Criteria:**
+* AC1: Student should be able to select visible anatomical structures individually using VR controllers.
+* AC2: The system should provide visual feedback when an anatomical structure is selected.
+* AC3: The student should be able to deselect the current selection or select another anatomical structure.
+
+### US-S05 – Grab and Manipulate Structures
+
+**Role:** Student
+
+**Goal:** Grabbing and moving the anatomical structures in the 3D pelvic model
+
+**Benefit:** Examining anatomical structures in more detail and understanding of their shapes.
+
+**Priority:** Must-have
+
+**Acceptance Criteria:**
+* AC1: The student should be able to grab the anatomical structures using VR controllers.
+* AC2: The student should be able to move and rotate the grabbed anatomical structure.
+* AC3: The student should be able to release the grabbed anatomical structure
+
+### US-S06 – Reset Model Position
+
+**Role:** Student
+
+**Goal:** Returning the 3D pelvic model and moved anatomical structure to initial positions.
+
+**Benefit:** Re-examining the anatomical structures in right positions and continuing to examine the model
+
+**Priority:** Must-have
+
+**Acceptance Criteria:**
+* AC1: The student should be able to access the reset option.
+* AC2: The model must return to their initial position and orientation when the reset operation occurs
+* AC3: The student should be able to continue interacting with the reset model without having to restart the application.
+
+### US-S07 – View Labels and Information Cards
+
+**Role:** Student
+
+**Goal:** Viewing labels and information cards anatomical structures that related
+
+**Benefit:** Learning the names, locations and functions of anatomical structures
+
+**Priority:** Must-have
+
+**Acceptance Criteria:**
+* AC1: The student should be able to view the label and information card that selected anatomical structure
+* AC2: The information card should include the name, location and function of the selected anatomical structure.
+* AC3: Labels and information cards should be readable in the VR environment.
+* AC4: The student should be able to open and close the information card and continue examining the anatomical model.
+
+### US-S08 – Access Multilingual Terminology
+
+**Role:** Student
+
+**Goal:** Accessing anatomical terminology in different languages
+
+**Benefit:** Learning the names of anatomical structures in different languages. Understanding the anatomical terminology used in educational materials.
+
+**Priority:** Must-have
+
+**Acceptance Criteria:**
+* AC1: The student should be able to access anatomical terminology in Turkish, English, Latin and Portuguese.
+* AC2: Anatomical terms should be correctly matched to the selected anatomical structure.
+* AC3: The student should be able to view anatomical terms on information cards.
+
+
+###  **US-S09 – Explore Pelvic Types and Diameters**
+
+
+###  **US-S10 – Complete Guided Learning Activities**
+
+
+
+###  **US-S11 – Access Assessment Mode**
+
+
+
+###  **US-S12 – Answer Questions on the 3D Model**
+
+
+
+###  **US-S13 – Receive Assessment Feedback**
+
+
+
+###  **US-S14 – View Pregnancy and Childbirth Animations**
+
+
+
+###  **US-S15 – Receive Guidance from AI Avatar**
+
+
+
+###  **US-S16 – Ask Questions to AI Assistant**
+
+
+
+###  **US-S17 – Adjust VR Comfort Settings** 
+
+
+
+### US-I01 Guide Students During VR Sessions (Berra)
+
+### US-I02 – Demonstrate Anatomical Structures
+
+**Role:** Instructor
+
+**Goal:** Demonstrating anatomical structures to students using the 3D pelvic model
+
+**Benefit:** Supplementing existing educational materials and explaining the relationships between anatomical structures more easily.
+
+**Priority:** Should-have
+
+**Acceptance Criteria:**
+* AC1: The instructor should have access to 3D pelvic model
+* AC2: The instructor should be able to use the model interactive features to demonstrate anatomical structures and layers.
+* AC3: The instructor should be able to display anatomical labels and information cards during lessons.
 
 ---
 
