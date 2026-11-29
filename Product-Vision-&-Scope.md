@@ -152,9 +152,6 @@ Text Input: Choose from common pre-programmed questions or input a custom questi
 
 ## 5.1. Student User Stories
 
-## 5.2. Instructor User Stories
-
-
 ### **US-S01 – Virtual Environment Navigation**
 
 
@@ -263,7 +260,6 @@ Text Input: Choose from common pre-programmed questions or input a custom questi
 * AC2: Anatomical terms should be correctly matched to the selected anatomical structure.
 * AC3: The student should be able to view anatomical terms on information cards.
 
-Arkadaşının formatı bu: başlık, kalın etiketler ve madde işaretli AC’ler. “Use case” yazmışsın ama user story’leri kastettiğini varsaydım. Beş story’ni bu formatta hazırladım, aşağıdaki bloğu doğrudan yapıştırabilirsin:
 
 ### US-S09 – Complete Guided Learning Activities
 
@@ -396,6 +392,9 @@ AC3: The assistant explicitly informs the user when a question falls outside its
 
 
 ###  **US-S17 – Adjust VR Comfort Settings** 
+
+
+## 5.2. Instructor User Stories
 
 
 
