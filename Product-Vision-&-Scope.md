@@ -552,6 +552,11 @@ While the initial release of PelVR focuses on core anatomical visualization and 
 ---
 
 # 7. Use Case Model
+<p align="center"> <img width="1000"alt="pelvr_use_case" src="https://github.com/user-attachments/assets/d815c102-5a65-4cd0-8448-b2923c288cff" /> <\p>
+
+<p align="center">
+  <strong>Figure 1. UML Use Case Diagram of the PelVR VR Learning System</strong>
+</p>
 
 ---
 
