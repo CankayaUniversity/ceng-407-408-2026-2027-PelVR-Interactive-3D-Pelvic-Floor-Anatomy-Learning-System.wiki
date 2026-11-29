@@ -409,7 +409,7 @@ To ensure accessibility and minimize VR-induced discomfort (cybersickness), PelV
 * AC4: The student can view the animated model from different angles while the animation is paused or playing.
 * AC5: In the simple scenario, at least one checkpoint question is asked and the student receives feedback on the answer.
 
-###  **US-S14 – View Pregnancy and Childbirth Animations**
+###  **US-S14 – Receive Guidance from AI Avatar**
 
 **Role:** Student
 
@@ -426,7 +426,7 @@ To ensure accessibility and minimize VR-induced discomfort (cybersickness), PelV
 * AC3: All avatar animations (idle, speaking, pointing) are properly synchronized with the audio narration and displayed text.
 
 
-###  **US-S15 – Receive Guidance from AI Avatar**
+###  **US-S15 – Ask Questions to AI Assistant**
 **Role:** Student
 
 **Goal:** Asking anatomical questions to the AI assistant during an active VR session
@@ -441,7 +441,7 @@ To ensure accessibility and minimize VR-induced discomfort (cybersickness), PelV
 * AC2: The Unity client successfully communicates with the FastAPI and ChromaDB backend to display a relevant answer within an acceptable response window.
 * AC3: The assistant explicitly informs the user when a question falls outside its indexed medical database instead of providing unverified information.
 
-###  **US-S16 – Ask Questions to AI Assistant**
+###  **US-S16 – Adjust VR Comfort Settings**
 
 **Role:** Student
 
