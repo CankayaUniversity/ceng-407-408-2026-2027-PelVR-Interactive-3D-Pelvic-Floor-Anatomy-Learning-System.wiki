@@ -3,6 +3,7 @@
 
 ## 1.1. Purpose
 This document defines the vision, scope and features of PelVR, a virtual reality (VR) learning environment for pelvic floor anatomy. It is written by the project team for the project team, the academic advisors and the instructors who will review the content, so that everyone shares the same idea of what PelVR will and will not do.
+
 The document serves four main purposes. First, it states the vision of the project and the educational problem it addresses. Second, it sets the scope and lists the main features of the system. Third, it introduces the User Stories and Acceptance Criteria that follow. The User Stories describe what students and instructors need from the system, and the Acceptance Criteria define when each need is considered met. Together they guide development, because they turn the vision into concrete tasks, and they guide testing, because each criterion can be checked. Fourth, it sets the project boundaries, so that features outside the scope are not added by accident and the limited development time is spent on the learning outcomes that matter most.
 
 
@@ -102,10 +103,14 @@ The secondary users are instructors in nursing and midwifery programmes. They ca
 
 ## 3.3. Assumptions and Constraints
 ### 3.3.1.Assumptions
+
 **Availability of hardware:** students utilizing virtual reality hardware (Meta Quest 2/3 or PCVR capable systems) will have compatible hardware to utilize the software, and sufficient physical space to engage in a safe interaction with the three-dimensional model environment. 
-Connectivity to network: the vr client will operate in a stable internet or local area network (lan), to enable communication between the external python FastAPI backend and chromadb vector database. 
-Vr basic literacy: students will have basic knowledge of standard vr controller input functions (pointing, grabbing, menu navigation) or students will be able to quickly learn through the initial on boarding features provided. 
-Validated information base: all anatomical textbooks, lecture materials, and clinical guideline information entered into chromadb is valid and up-to-date; peer reviewed; properly formatted and deployed. 
+
+**Connectivity to network: **the vr client will operate in a stable internet or local area network (lan), to enable communication between the external python FastAPI backend and chromadb vector database. 
+
+**Vr basic literacy:** students will have basic knowledge of standard vr controller input functions (pointing, grabbing, menu navigation) or students will be able to quickly learn through the initial on boarding features provided. 
+
+**Validated information base:** all anatomical textbooks, lecture materials, and clinical guideline information entered into chromadb is valid and up-to-date; peer reviewed; properly formatted and deployed. 
 
 ### 3.3.2. Constraints
 **Budgetary constrictions of standalone mobile chip set based VR systems:** due to budgetary constraints associated with the number of polygons used in Blender mode modeling of the pelvic floor anatomy, there are significant limits placed on polygon counts, texture resolution, and draw call quantities that exist on these systems. These restrictions also limit the amount of natural language processing (nlp) and vector search processing that may occur on the headset itself. Therefore all nlp and vector search processes must be executed remotely at the FastAPI server.
@@ -194,7 +199,8 @@ To ensure accessibility and minimize VR-induced discomfort (cybersickness), PelV
 
 ## 5.1. Student User Stories
 
-### **US-S01 – Virtual Environment Navigation**
+### US-S01 – Virtual Environment Navigation
+
 **Role:** Student
 
 **Goal:** Move around the virtual hospital and between its rooms in a simple and comfortable way.
@@ -215,7 +221,7 @@ To ensure accessibility and minimize VR-induced discomfort (cybersickness), PelV
 * AC8: Navigation works in both seated and standing mode, and all rooms and interactive objects can be reached in both.
 * AC9: In a usability test, a new student reaches all rooms within the first-use tutorial, within the target time defined by the team.
 
-### **US-S02 – 3D Pelvic Model Exploration**
+### US-S02 – 3D Pelvic Model Exploration
 **Role:** Student
 
 **Goal:** Examining the 3D pelvic model from different angles
@@ -469,7 +475,7 @@ Benefit: Students can study without discomfort such as motion sickness or eye st
 
 
 
-### US-I01 Guide Students During VR Sessions
+### US-I01 – Guide Students During VR Sessions
 
 **Role:** Instructor
 
@@ -510,7 +516,7 @@ Benefit: Students can study without discomfort such as motion sickness or eye st
 ## 6.1. In Scope
 PelVR's current version contains the following features and components:
 
-**3D Pelvic Floor Visualization:** 3D models of female (and/or male) pelvic floor with high detail—bones, multiple layers of muscles, ligaments, nerves, and blood vessels modeled in Blender and optimized for Unity VR.
+**3D Pelvic Floor Visualization:** 3D models of female pelvic floor with bones, multiple layers of muscles, ligaments, nerves, and blood vessels modeled in Blender and optimized for Unity VR.
 
 **Interactive Model Manipulation: **Core VR interactions such as grabbing, 360-degree rotation, scaling and resetting views, as well as hiding/isolating specific layers of anatomy.
 
