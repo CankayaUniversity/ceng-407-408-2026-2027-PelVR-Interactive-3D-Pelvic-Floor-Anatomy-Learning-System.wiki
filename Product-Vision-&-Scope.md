@@ -184,7 +184,8 @@ Text Input: Choose from common pre-programmed questions or input a custom questi
 **FR-4.9.7 (Confidence Threshold and Fallback):** If a user poses a question that is not addressed in the indexed medical texts, or one whose similarity score in ChromaDB is below the set threshold, the assistant should say it does not have any information on this topic, rather than make unverifiable claims.
 
 ## 4.9. Basic UI and Comfort Settings
-To ensure accessibility and minimize VR-induced discomfort (cybersickness), PelVR provides a user-friendly interface paired with customizable comfort settings. The UI relies on clean, legible panels and ergonomic placement within the user's comfortable viewing zone. For movement and orientation, students can choose between continuous locomotion or comfort-focused options such as point-and-click teleportation and snap turning. Additionally, the environment supports seated usage with adjustable height calibration, enabling students to complete all exploration, puzzle, and Q&A activities comfortably regardless of physical space constraints or prior VR experience. 
+
+To ensure accessibility and minimize VR-induced discomfort (cybersickness), PelVR provides a user-friendly interface paired with customizable comfort settings. The UI relies on clean, legible panels and ergonomic placement within the user's comfortable viewing zone. For movement and orientation, students can choose between continuous locomotion or comfort-focused options such as point-and-click teleportation and snap turning. Additionally, the environment supports seated usage with adjustable height calibration, enabling students to complete all exploration, puzzle, and Q&A activities comfortably regardless of physical space constraints or prior VR experience.
 ---
 
 # 5. User Stories
