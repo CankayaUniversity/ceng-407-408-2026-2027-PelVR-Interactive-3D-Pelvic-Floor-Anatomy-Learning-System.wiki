@@ -171,23 +171,23 @@ PelVR combines an avatar virtual guide in the scene with a RAG (Retrieval-Augmen
 
 **Functional Requirements**
 
-**FR-4.9.1 (Avatar Presence and States):** The Unity VR environment will display a 3D guide Avatar in the user's peripheral workspace, but not blocking a central view of the pelvic floor model. The avatar will smoothly move between simple animation poses: Holding, Listening, Speaking, Pointing.
+**FR-4.8.1 (Avatar Presence and States):** The Unity VR environment will display a 3D guide Avatar in the user's peripheral workspace, but not blocking a central view of the pelvic floor model. The avatar will smoothly move between simple animation poses: Holding, Listening, Speaking, Pointing.
 
 Avatars shall pre-structure and offer short audio and textual introductions regarding spatial relationships and functional roles when a user enters a particular learning module, or clicks on a specific anatomical structure (e.g., levator ani, obturator internus, pudendal nerve, or pelvic ligaments).
 
-**FR-4.9.3 (User Query Input):** During an active session, the system shall enable two different input methods for users to ask anatomical questions:
+**FR-4.8.3 (User Query Input):** During an active session, the system shall enable two different input methods for users to ask anatomical questions:
 
 Voice Input: Recording participant voice with the microphone on the VR headset, converting voice to text (Speech-to-Text).
 
 Text Input: Choose from common pre-programmed questions or input a custom question via a virtual keyboard on a floating UI panel, available in VR.
 
-**FR-4.9.4 (RAG Backend Integration):** The Unity client shall asynchronously send an HTTP POST request to the FastAPI server upon submitting a user query that includes the text query and current session context (e.g., anatomical structure that is currently selected).
+**FR-4.8.4 (RAG Backend Integration):** The Unity client shall asynchronously send an HTTP POST request to the FastAPI server upon submitting a user query that includes the text query and current session context (e.g., anatomical structure that is currently selected).
 
-**FR-4.9.5 (Grounded Response Generation):** The FastAPI service shall ask chromadb to return the most relevant chunks of anatomical text and return a concise and accurate response that is strictly based on the returned context.
+**FR-4.8.5 (Grounded Response Generation):** The FastAPI service shall ask chromadb to return the most relevant chunks of anatomical text and return a concise and accurate response that is strictly based on the returned context.
 
-**FR-4.9.6 (Multimodal Response Delivery):** The answer shall be clearly displayed on a VR UI (virtual reality user interface) wrist panel or floated on the screen and optionally spoken using text-to-speech and synced to avatar speaking state.
+**FR-4.8.6 (Multimodal Response Delivery):** The answer shall be clearly displayed on a VR UI (virtual reality user interface) wrist panel or floated on the screen and optionally spoken using text-to-speech and synced to avatar speaking state.
 
-**FR-4.9.7 (Confidence Threshold and Fallback):** If a user poses a question that is not addressed in the indexed medical texts, or one whose similarity score in ChromaDB is below the set threshold, the assistant should say it does not have any information on this topic, rather than make unverifiable claims.
+**FR-4.8.7 (Confidence Threshold and Fallback):** If a user poses a question that is not addressed in the indexed medical texts, or one whose similarity score in ChromaDB is below the set threshold, the assistant should say it does not have any information on this topic, rather than make unverifiable claims.
 
 ## 4.9. Basic UI and Comfort Settings
 
