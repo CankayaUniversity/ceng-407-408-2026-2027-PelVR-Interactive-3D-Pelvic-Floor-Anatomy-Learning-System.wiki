@@ -171,9 +171,9 @@ PelVR combines an avatar virtual guide in the scene with a RAG (Retrieval-Augmen
 
 **Functional Requirements**
 
-**FR-4.8.1 (Avatar Presence and States):** The Unity VR environment will display a 3D guide Avatar in the user's peripheral workspace, but not blocking a central view of the pelvic floor model. The avatar will smoothly move between simple animation poses: Holding, Listening, Speaking, Pointing.
+**FR-4.8.1 (Avatar Presence and States):** The Unity VR environment will display a 3D guide Avatar in the user's peripheral workspace, but not blocking a central view of the pelvic floor model. The avatar will smoothly move between simple animation poses: IDLE, Listening, Speaking, Pointing.
 
-Avatars shall pre-structure and offer short audio and textual introductions regarding spatial relationships and functional roles when a user enters a particular learning module, or clicks on a specific anatomical structure (e.g., levator ani, obturator internus, pudendal nerve, or pelvic ligaments).
+**FR-4.8.2 (Contextual Module and Structure Guidance):** Avatars shall pre-structure and offer short audio and textual introductions regarding spatial relationships and functional roles when a user enters a particular learning module, or clicks on a specific anatomical structure (e.g., levator ani, obturator internus, pudendal nerve, or pelvic ligaments).
 
 **FR-4.8.3 (User Query Input):** During an active session, the system shall enable two different input methods for users to ask anatomical questions:
 
