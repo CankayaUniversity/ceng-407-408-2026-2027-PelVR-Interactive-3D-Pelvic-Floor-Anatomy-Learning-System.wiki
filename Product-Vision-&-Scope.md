@@ -120,7 +120,7 @@ Validated information base: all anatomical textbooks, lecture materials, and cli
 # 4. Main Features
 
 ## 4.1. Virtual Environment and Navigation
-
+PelVR provides an immersive virtual hospital environment specifically tailored for nursing and midwifery education. The virtual space is organized into distinct functional zones, including a central Lobby, an Anatomy Laboratory, an Assessment Room, and a dedicated AI Q&A Room. Upon entering the simulation, students start in the Lobby, where they can view orientation prompts, select learning modules, and navigate seamlessly between rooms using interactive portals or a wrist-mounted navigation menu. Clear spatial signage and intuitive visual indicators guide users throughout the facility, reducing cognitive load and allowing students to focus on anatomical learning rather than complex navigation. 
 
 ## 4.2. 3D Pelvic Anatomy Exploration
 
@@ -184,7 +184,7 @@ Text Input: Choose from common pre-programmed questions or input a custom questi
 **FR-4.9.7 (Confidence Threshold and Fallback):** If a user poses a question that is not addressed in the indexed medical texts, or one whose similarity score in ChromaDB is below the set threshold, the assistant should say it does not have any information on this topic, rather than make unverifiable claims.
 
 ## 4.9. Basic UI and Comfort Settings
-
+To ensure accessibility and minimize VR-induced discomfort (cybersickness), PelVR provides a user-friendly interface paired with customizable comfort settings. The UI relies on clean, legible panels and ergonomic placement within the user's comfortable viewing zone. For movement and orientation, students can choose between continuous locomotion or comfort-focused options such as point-and-click teleportation and snap turning. Additionally, the environment supports seated usage with adjustable height calibration, enabling students to complete all exploration, puzzle, and Q&A activities comfortably regardless of physical space constraints or prior VR experience. 
 ---
 
 # 5. User Stories
@@ -192,7 +192,25 @@ Text Input: Choose from common pre-programmed questions or input a custom questi
 ## 5.1. Student User Stories
 
 ### **US-S01 – Virtual Environment Navigation**
+**Role:** Student
 
+**Goal:** Move around the virtual hospital and between its rooms in a simple and comfortable way.
+
+**Benefit:** Students can reach the anatomy, learning and assessment areas without help and spend their time learning instead of figuring out the controls.
+
+**Priority:** Must-have
+
+**Acceptance Criteria:**
+
+* AC1: The virtual hospital contains three clearly marked rooms and each room has a visible sign on its door.
+* AC2: Every session starts in a starting lobby, where a menu shows each room's name.
+* AC3: The student can reach any room from the main menu or from marked points in the environment, without any complicated action.
+* AC4: The student can move through the virtual hospital by walking or by teleporting to a chosen spot, and can switch between the two at any time. Physical walking inside the play area is also supported, and the view follows the student's real movement.
+* AC5: The student can only move to valid positions and cannot pass through walls, the floor or the 3D pelvic model, or leave the virtual hospital.
+* AC6: When a room is entered, a progress indicator is shown during loading, and the student is never left in an empty or frozen view.
+* AC7: The student can return to the starting lobby or open the main menu from every room with one action.
+* AC8: Navigation works in both seated and standing mode, and all rooms and interactive objects can be reached in both.
+* AC9: In a usability test, a new student reaches all rooms within the first-use tutorial, within the target time defined by the team.
 
 ### **US-S02 – 3D Pelvic Model Exploration**
 **Role:** Student
