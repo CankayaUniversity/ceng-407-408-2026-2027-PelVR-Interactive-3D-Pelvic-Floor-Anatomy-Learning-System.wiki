@@ -46,13 +46,17 @@ The secondary users are instructors in nursing and midwifery programmes. They ca
 
 **Modes of use:** PelVR supports two modes of use: (1) individual self-study, in which a student explores, practises and takes assessments at their own pace, and (2) instructor supervised sessions, in which small groups take turns with the available headsets while the instructor guides them. Sessions are planned to last about 20–25 minutes to limit fatigue and cybersickness.
 
-**Interaction: **Users interact through the VR controllers: pointing and pressing the trigger to select a structure or a menu item, holding the grip button to grab and move a structure and using the small joystick on the controller to jump to another spot in the room or to turn left and right. The same actions are used in every area of the virtual hospital so that students only need to learn them once.
+**Interaction:** Users interact through the VR controllers: pointing and pressing the trigger to select a structure or a menu item, holding the grip button to grab and move a structure and using the small joystick on the controller to jump to another spot in the room or to turn left and right. The same actions are used in every area of the virtual hospital so that students only need to learn them once.
 General usage flow: A typical session follows the steps below:
 
-**1. **The student puts on the headset and starts PelVR, arriving in the lobby of the virtual hospital.
+**1.** The student puts on the headset and starts PelVR, arriving in the lobby of the virtual hospital.
+
 **2.** A guide character welcomes the student, who enters a name with the virtual keyboard and learns the basic controls.
+
 **3.** The student chooses an area from the lobby menu: the Anatomy Laboratory to explore the model, complete guided learning activities and watch pregnancy and childbirth animations; the Assessment Room to take an assessment; or the AI Q&A Room to ask the AI assistant questions.
-**4. **The student completes the chosen activity and receives feedback.
+
+**4.** The student completes the chosen activity and receives feedback.
+
 **5.** The student returns to the lobby to choose another area or ends the session and removes the headset.
 
 ## 3.3. Assumptions and Constraints
