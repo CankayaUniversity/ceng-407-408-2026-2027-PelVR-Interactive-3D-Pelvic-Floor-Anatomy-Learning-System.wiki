@@ -43,7 +43,20 @@
 
 
 ## 3.3. Assumptions and Constraints
+### 3.3.1.Assumptions
+Availability of hardware: students utilizing virtual reality hardware (Meta Quest 2/3 or PCVR capable systems) will have compatible hardware to utilize the software, and sufficient physical space to engage in a safe interaction with the three-dimensional model environment. 
+Connectivity to network: the vr client will operate in a stable internet or local area network (lan), to enable communication between the external python FastAPI backend and chromadb vector database. 
+Vr basic literacy: students will have basic knowledge of standard vr controller input functions (pointing, grabbing, menu navigation) or students will be able to quickly learn through the initial on boarding features provided. 
+Validated information base: all anatomical textbooks, lecture materials, and clinical guideline information entered into chromadb is valid and up-to-date; peer reviewed; properly formatted and deployed. 
 
+### 3.3.2. Restrictions
+Budgetary constrictions of standalone mobile chip set based vr systems: due to budgetary constraints associated with the number of polygons used in Blender mode modeling of the pelvic floor anatomy, there are significant limits placed on polygon counts, texture resolution, and draw call quantities that exist on these systems. These restrictions also limit the amount of natural language processing (nlp) and vector search processing that may occur on the headset itself. Therefore all nlp and vector search processes must be executed remotely at the FastAPI server.
+
+Real time interaction response times: the real time interaction between the user and the system depends upon round trip time (rtt) of the network requests, speed of retrieval of vectors from chromadb, and latency of inference operations within the large language model (llm). If rtt's become too long, it could detract from user immersion while interacting with the virtual reality environment and create a sense of discomfort for the user. Asynchronous api calls and loading indicators should be utilized to inform users when responses may take longer than expected.
+
+Scope of educational content and medical liability: the AI assistant system shall function solely as an educational study aid. The system shall be limited to the scope defined in the user prompts and vector retrieval thresholds to prevent providing clinical diagnoses, treatment plans, patient specific medical advice etc.
+
+Development timeline: development of avatar animations, lip syncing and anatomical sub structures are subject to the academic semester timeline and available team resources.
 ---
 
 # 4. Main Features
