@@ -44,19 +44,19 @@
 
 ## 3.3. Assumptions and Constraints
 ### 3.3.1.Assumptions
-Availability of hardware: students utilizing virtual reality hardware (Meta Quest 2/3 or PCVR capable systems) will have compatible hardware to utilize the software, and sufficient physical space to engage in a safe interaction with the three-dimensional model environment. 
+**Availability of hardware:** students utilizing virtual reality hardware (Meta Quest 2/3 or PCVR capable systems) will have compatible hardware to utilize the software, and sufficient physical space to engage in a safe interaction with the three-dimensional model environment. 
 Connectivity to network: the vr client will operate in a stable internet or local area network (lan), to enable communication between the external python FastAPI backend and chromadb vector database. 
 Vr basic literacy: students will have basic knowledge of standard vr controller input functions (pointing, grabbing, menu navigation) or students will be able to quickly learn through the initial on boarding features provided. 
 Validated information base: all anatomical textbooks, lecture materials, and clinical guideline information entered into chromadb is valid and up-to-date; peer reviewed; properly formatted and deployed. 
 
-### 3.3.2. Restrictions
-Budgetary constrictions of standalone mobile chip set based vr systems: due to budgetary constraints associated with the number of polygons used in Blender mode modeling of the pelvic floor anatomy, there are significant limits placed on polygon counts, texture resolution, and draw call quantities that exist on these systems. These restrictions also limit the amount of natural language processing (nlp) and vector search processing that may occur on the headset itself. Therefore all nlp and vector search processes must be executed remotely at the FastAPI server.
+### 3.3.2. Constraints
+**Budgetary constrictions of standalone mobile chip set based VR systems:** due to budgetary constraints associated with the number of polygons used in Blender mode modeling of the pelvic floor anatomy, there are significant limits placed on polygon counts, texture resolution, and draw call quantities that exist on these systems. These restrictions also limit the amount of natural language processing (nlp) and vector search processing that may occur on the headset itself. Therefore all nlp and vector search processes must be executed remotely at the FastAPI server.
 
-Real time interaction response times: the real time interaction between the user and the system depends upon round trip time (rtt) of the network requests, speed of retrieval of vectors from chromadb, and latency of inference operations within the large language model (llm). If rtt's become too long, it could detract from user immersion while interacting with the virtual reality environment and create a sense of discomfort for the user. Asynchronous api calls and loading indicators should be utilized to inform users when responses may take longer than expected.
+**Real time interaction response times:** the real time interaction between the user and the system depends upon round trip time (rtt) of the network requests, speed of retrieval of vectors from chromadb, and latency of inference operations within the large language model (llm). If rtt's become too long, it could detract from user immersion while interacting with the virtual reality environment and create a sense of discomfort for the user. Asynchronous api calls and loading indicators should be utilized to inform users when responses may take longer than expected.
 
-Scope of educational content and medical liability: the AI assistant system shall function solely as an educational study aid. The system shall be limited to the scope defined in the user prompts and vector retrieval thresholds to prevent providing clinical diagnoses, treatment plans, patient specific medical advice etc.
+**Scope of educational content and medical liability:** the AI assistant system shall function solely as an educational study aid. The system shall be limited to the scope defined in the user prompts and vector retrieval thresholds to prevent providing clinical diagnoses, treatment plans, patient specific medical advice etc.
 
-Development timeline: development of avatar animations, lip syncing and anatomical sub structures are subject to the academic semester timeline and available team resources.
+**Development timeline:** development of avatar animations, lip syncing and anatomical sub structures are subject to the academic semester timeline and available team resources.
 ---
 
 # 4. Main Features
@@ -100,8 +100,30 @@ Anatomical terminology will provided in Turkish, English, Latin and Portuguese. 
 ## 4.7. Pregnancy and Childbirth-Related Anatomical Visualization
 
 
-## 4.8. AI-Powered Guide Avatar and Q&A
+## 4.9. AI-Powered Guide Avatar and Q&A
+**Overview**
 
+PelVR combines an avatar virtual guide in the scene with a RAG (Retrieval-Augmented Generation) pipeline to meet the need of moving from a passive 3D model inspection to an active guided learning experience. This module leverages a Python FastAPI backend and ChromaDB vector store to deliver contextual explanations of pelvic floor structures and answer user questions with trusted pelvic floor anatomical literature.
+
+**Functional Requirements**
+
+**FR-4.9.1 (Avatar Presence and States): **The Unity VR environment will display a 3D guide Avatar in the user's peripheral workspace, but not blocking a central view of the pelvic floor model. The avatar will smoothly move between simple animation poses: Holding, Listening, Speaking, Pointing.
+
+Avatars shall pre-structure and offer short audio and textual introductions regarding spatial relationships and functional roles when a user enters a particular learning module, or clicks on a specific anatomical structure (e.g., levator ani, obturator internus, pudendal nerve, or pelvic ligaments).
+
+**FR-4.9.3 (User Query Input):** During an active session, the system shall enable two different input methods for users to ask anatomical questions:
+
+Voice Input: Recording participant voice with the microphone on the VR headset, converting voice to text (Speech-to-Text).
+
+Text Input: Choose from common pre-programmed questions or input a custom question via a virtual keyboard on a floating UI panel, available in VR.
+
+**FR-4.9.4 (RAG Backend Integration):** The Unity client shall asynchronously send an HTTP POST request to the FastAPI server upon submitting a user query that includes the text query and current session context (e.g., anatomical structure that is currently selected).
+
+**FR-4.9.5 (Grounded Response Generation):** The FastAPI service shall ask chromadb to return the most relevant chunks of anatomical text and return a concise and accurate response that is strictly based on the returned context.
+
+**FR-4.9.6 (Multimodal Response Delivery):** The answer shall be clearly displayed on a VR UI (virtual reality user interface) wrist panel or floated on the screen and optionally spoken using text-to-speech and synced to avatar speaking state.
+
+**FR-4.9.7 (Confidence Threshold and Fallback):** If a user poses a question that is not addressed in the indexed medical texts, or one whose similarity score in ChromaDB is below the set threshold, the assistant should say it does not have any information on this topic, rather than make unverifiable claims.
 
 ## 4.9. Basic UI and Comfort Settings
 
@@ -247,11 +269,39 @@ Anatomical terminology will provided in Turkish, English, Latin and Portuguese. 
 
 
 ###  **US-S15 – Receive Guidance from AI Avatar**
+Role: Student
 
+Goal: Receiving clear visual and verbal guidance from the AI avatar while exploring the pelvic floor modules
+
+Benefit: Navigating complex 3D anatomical structures and completing learning modules without feeling overwhelmed by information
+
+Priority: Must-have
+
+Acceptance Criteria:
+
+AC1: The avatar is rendered and scaled appropriately within the peripheral VR workspace without negatively impacting the frame rate.
+
+AC2: When an anatomical structure is selected or a new module is started, the avatar provides relevant contextual explanations.
+
+AC3: All avatar animations (idle, speaking, pointing) are properly synchronized with the audio narration and displayed text.
 
 
 ###  **US-S16 – Ask Questions to AI Assistant**
+Role: Student
 
+Goal: Asking anatomical questions to the AI assistant during an active VR session
+
+Benefit: Getting immediate, accurate answers grounded in verified medical literature without leaving the simulation
+
+Priority: Must-have
+
+Acceptance Criteria:
+
+AC1: Students should be able to submit questions using either VR headset voice input (Speech-to-Text) or the virtual UI panel.
+
+AC2: The Unity client successfully communicates with the FastAPI and ChromaDB backend to display a relevant answer within an acceptable response window.
+
+AC3: The assistant explicitly informs the user when a question falls outside its indexed medical database instead of providing unverified information.
 
 
 ###  **US-S17 – Adjust VR Comfort Settings** 
@@ -280,10 +330,30 @@ Anatomical terminology will provided in Turkish, English, Latin and Portuguese. 
 # 6. Scope Boundaries
 
 ## 6.1. In Scope
+PelVR's current version contains the following features and components:
 
+**3D Pelvic Floor Visualization:** 3D models of female (and/or male) pelvic floor with high detail—bones, multiple layers of muscles, ligaments, nerves, and blood vessels modeled in Blender and optimized for Unity VR.
+
+**Interactive Model Manipulation: **Core VR interactions such as grabbing, 360-degree rotation, scaling and resetting views, as well as hiding/isolating specific layers of anatomy.
+
+**Anatomical Labeling and Inspection:** Interactive selection of structures to view names, attachments, inner- vations, and clinical relevance.
+
+**AI Guide Avatar & RAG Q&A**: Embedded virtual assistant for guiding a user through modules and answering anatomical questions based on the domain, with FastAPI and ChromaDB.
+
+**Self-Assessment Scenarios:** Basic interactive Identification prompts /(QUIZ) checkpoints to test the Spatial understanding of the students.
 
 ## 6.2. Out of Scope
+The following items are not included in the scope of the current project to keep it centered on key education goals and on-track for completion:
 
+**Surgical and Procedural Simulation:** In real-time simulation of soft tissue deformation physics, surgical cutting, suturing physics, bleeding simulation, or integrated specialized medical haptic gloves.
+
+**Clinical and Diagnostic Applications:** Importing patient-specific DICOM/MRI/CT scans to be reconstructed in three dimensions or using the AI assistant to aid clinical decision making.
+
+**Multi-User / Multiplayer Sessions: **Synchronous networked classrooms, voice chat with several students, or live classroom sessions with an instructor and students in VR.
+
+**Full-Body Human Anatomy:** Anatomical regions not associated with the PF (e.g., complex of the upper or lower extremity, or thorax or cranial systems).
+
+**Custom Curriculum Authoring Tool:** an independent web portal (or ChromaDB app) for students/teachers to upload their own 3D models, or to retrain the weights of the underlying LLM (admin changes at the backend level are currently implemented for changes in the ChromaDB documents).
 
 ## 6.3. Future Work
 
@@ -295,3 +365,6 @@ Anatomical terminology will provided in Turkish, English, Latin and Portuguese. 
 ---
 
 # 8. Conclusion
+The PelVR Software Requirements Specification provides a solid technical and functional basis for an interactive Virtual Reality platform for teaching Pelvic Floor Anatomy. The intricate and multi-layered spatial relationships between pelvic muscles, ligaments, and neurovascular structures are often hard for students to understand, particularly with the help of traditional 2D textbooks and static diagrams. Combining meticulously refined 3D models created with Blender 3D and Unity with the domain-specific RAG assistant developed using FastAPI and ChromaDB, PelVR not only provides hands-on spatial exploration but delivers instant, dependable academic assistance.
+
+Explicit scope boundaries, realistic hardware constraints and structured requirements ensures that the development efforts are focused towards pedagogical accuracy and smooth VR performance. In the next stage of system design and implementation, this document will be the common point of reference for the team to create, test and deliver an effective educational system tool for medical and health sciences training.
