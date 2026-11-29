@@ -31,16 +31,29 @@
 # 3. Target Users and Context
 
 ## 3.1. Users
-
+PelVR has two user groups. Students use the system directly to learn and test themselves. Instructors use it as a teaching tool and, together with domain experts, check that its content is accurate. The characteristics below guide the design of the features in Section 4 and the user stories in Section 5.
 
 ### 3.1.1. Primary Users
-
+The primary users are undergraduate nursing and midwifery students whose curriculum covers the anatomy of the pelvis, the pelvic floor and the mechanism of labour. They need to understand how the pelvic bones, joints and pelvic floor muscles relate to each other in three dimensions, recognise pelvis types and understand how these structures adapt during labour. Students usually have basic anatomy knowledge from lectures and 2D materials, but most have little or no experience with VR. The system should use simple controller actions and support short sessions.
 
 ### 3.1.2. Secondary Users
-
+The secondary users are instructors in nursing and midwifery programmes. They can use PelVR as a supplementary material in lessons, introduce the system to students and supervise or guide their VR sessions. Together with domain experts, instructors also review the anatomical models, labels, learning tasks, assessment questions and animations to ensure that the content is accurate and aligned with course outcomes.
 
 ## 3.2. Usage Environment
+Physical setting: PelVR is intended for use in university classrooms and in nursing and midwifery skills laboratories. Because users move through the virtual hospital by teleportation rather than by walking, only a small cleared area around each user is needed for standing use, and a chair is enough for seated use.
 
+Hardware: The system runs on standalone Meta Quest headsets with their two hand controllers, so no PC or cable is required during normal use. All features work offline except the AI-powered Q&A (Section 4.8), which needs an internet connection. The headset view can be mirrored to a classroom screen so that an instructor or other students can follow what the user sees.
+
+Modes of use: PelVR supports two modes of use: (1) individual self-study, in which a student explores, practises and takes assessments at their own pace, and (2) instructor supervised sessions, in which small groups take turns with the available headsets while the instructor guides them. Sessions are planned to last about 20–25 minutes to limit fatigue and cybersickness.
+
+Interaction: Users interact through the VR controllers: pointing and pressing the trigger to select a structure or a menu item, holding the grip button to grab and move a structure and using the small joystick on the controller to jump to another spot in the room or to turn left and right. The same actions are used in every area of the virtual hospital so that students only need to learn them once.
+General usage flow: A typical session follows the steps below:
+
+The student puts on the headset and starts PelVR, arriving in the lobby of the virtual hospital.
+A guide character welcomes the student, who enters a name with the virtual keyboard and learns the basic controls.
+The student chooses an area from the lobby menu: the Anatomy Laboratory to explore the model, complete guided learning activities and watch pregnancy and childbirth animations; the Assessment Room to take an assessment; or the AI Q&A Room to ask the AI assistant questions.
+The student completes the chosen activity and receives feedback.
+The student returns to the lobby to choose another area or ends the session and removes the headset.
 
 ## 3.3. Assumptions and Constraints
 ### 3.3.1.Assumptions
@@ -132,113 +145,143 @@ Text Input: Choose from common pre-programmed questions or input a custom questi
 # 5. User Stories
 
 ## 5.1. Student User Stories
-US-S01 – Virtual Environment Navigation
-US-S02 – 3D Pelvic Model Exploration
-Role: Student
 
-Goal: Examining the 3D pelvic model from different angles
+## 5.2. Instructor User Stories
 
-Benefit: Understanding the shapes, locations and spatial relationships of anatomical structures
 
-Priority: Must-Have
+### **US-S01 – Virtual Environment Navigation**
 
-Acceptance Criteria:
 
-AC1: Student should be able to access the 3D pelvic model in the anatomy laboratory.
-AC2: Student should be able to examine the model by rotating it
-AC3: Student should be able to examine the model more closely by zooming in and out.
-US-S03 – Anatomical Layer Visibility
-Role: Student
+### **US-S02 – 3D Pelvic Model Exploration**
+**Role:** Student
 
-Goal: Showing and hiding individual the anatomical layers in the 3D pelvic model
+**Goal:** Examining the 3D pelvic model from different angles
 
-Benefit: Examining the anatomical structures located under or behind other structures. Understanding the relationships between the layers
+**Benefit:** Understanding the shapes, locations and spatial relationships of anatomical structures
 
-Priority: Must-have
+**Priority:** Must-Have
 
-Acceptance Criteria:
+**Acceptance Criteria:**
+* AC1: Student should be able to access the 3D pelvic model in the anatomy laboratory.
+* AC2: Student should be able to examine the model by rotating it
+* AC3: Student should be able to examine the model more closely by zooming in and out.
 
-AC1: Students should be able to access the visibility controls of the anatomical layers.
-AC2: Students should be able to display or hide anatomical layers independently of the other layers.
-AC3: Students should be able to make hidden layers visible without restart.
-US-S04 – Anatomical Structure Selection
-Role: Student
+### US-S03 – Anatomical Layer Visibility
 
-Goal: Selecting the anatomical structures individually on the 3D pelvic model
+**Role:** Student
 
-Benefit: Distinguishing specific anatomical structures from others and examining them
+**Goal:** Showing and hiding individual the anatomical layers in the 3D pelvic model
 
-Priority: Must-have
+**Benefit:** Examining the anatomical structures located under or behind other structures. Understanding the relationships between the layers
 
-Acceptance Criteria:
+**Priority:** Must-have
 
-AC1: Student should be able to select visible anatomical structures individually using VR controllers.
-AC2: The system should provide visual feedback when an anatomical structure is selected.
-AC3: The student should be able to deselect the current selection or select another anatomical structure.
-US-S05 – Grab and Manipulate Structures
-Role: Student
+**Acceptance Criteria:**
+* AC1: Students should be able to access the visibility controls of the anatomical layers.
+* AC2: Students should be able to display or hide anatomical layers independently of the other layers.
+* AC3: Students should be able to make hidden layers visible without restart.
 
-Goal: Grabbing and moving the anatomical structures in the 3D pelvic model
+### US-S04 – Anatomical Structure Selection
 
-Benefit: Examining anatomical structures in more detail and understanding of their shapes.
+**Role:** Student
 
-Priority: Must-have
+**Goal:** Selecting the anatomical structures individually on the 3D pelvic model
 
-Acceptance Criteria:
+**Benefit:** Distinguishing specific anatomical structures from others and examining them
 
-AC1: The student should be able to grab the anatomical structures using VR controllers.
-AC2: The student should be able to move and rotate the grabbed anatomical structure.
-AC3: The student should be able to release the grabbed anatomical structure
-US-S06 – Reset Model Position
-Role: Student
+**Priority:** Must-have
 
-Goal: Returning the 3D pelvic model and moved anatomical structure to initial positions.
+**Acceptance Criteria:**
+* AC1: Student should be able to select visible anatomical structures individually using VR controllers.
+* AC2: The system should provide visual feedback when an anatomical structure is selected.
+* AC3: The student should be able to deselect the current selection or select another anatomical structure.
 
-Benefit: Re-examining the anatomical structures in right positions and continuing to examine the model
+### US-S05 – Grab and Manipulate Structures
 
-Priority: Must-have
+**Role:** Student
 
-Acceptance Criteria:
+**Goal:** Grabbing and moving the anatomical structures in the 3D pelvic model
 
-AC1: The student should be able to access the reset option.
-AC2: The model must return to their initial position and orientation when the reset operation occurs
-AC3: The student should be able to continue interacting with the reset model without having to restart the application.
-US-S07 – View Labels and Information Cards
-Role: Student
+**Benefit:** Examining anatomical structures in more detail and understanding of their shapes.
 
-Goal: Viewing labels and information cards anatomical structures that related
+**Priority:** Must-have
 
-Benefit: Learning the names, locations and functions of anatomical structures
+**Acceptance Criteria:**
+* AC1: The student should be able to grab the anatomical structures using VR controllers.
+* AC2: The student should be able to move and rotate the grabbed anatomical structure.
+* AC3: The student should be able to release the grabbed anatomical structure
 
-Priority: Must-have
+### US-S06 – Reset Model Position
 
-Acceptance Criteria:
+**Role:** Student
 
-AC1: The student should be able to view the label and information card that selected anatomical structure
-AC2: The information card should include the name, location and function of the selected anatomical structure.
-AC3: Labels and information cards should be readable in the VR environment.
-AC4: The student should be able to open and close the information card and continue examining the anatomical model.
-US-S08 – Access Multilingual Terminology
-Role: Student
+**Goal:** Returning the 3D pelvic model and moved anatomical structure to initial positions.
 
-Goal: Accessing anatomical terminology in different languages
+**Benefit:** Re-examining the anatomical structures in right positions and continuing to examine the model
 
-Benefit: Learning the names of anatomical structures in different languages. Understanding the anatomical terminology used in educational materials.
+**Priority:** Must-have
 
-Priority: Must-have
+**Acceptance Criteria:**
+* AC1: The student should be able to access the reset option.
+* AC2: The model must return to their initial position and orientation when the reset operation occurs
+* AC3: The student should be able to continue interacting with the reset model without having to restart the application.
 
-Acceptance Criteria:
+### US-S07 – View Labels and Information Cards
 
-AC1: The student should be able to access anatomical terminology in Turkish, English, Latin and Portuguese.
-AC2: Anatomical terms should be correctly matched to the selected anatomical structure.
-AC3: The student should be able to view anatomical terms on information cards.
-US-S09 – Explore Pelvic Types and Diameters
-US-S10 – Complete Guided Learning Activities
-US-S11 – Access Assessment Mode
-US-S12 – Answer Questions on the 3D Model
-US-S13 – Receive Assessment Feedback
-US-S14 – View Pregnancy and Childbirth Animations
-US-S15 – Receive Guidance from AI Avatar
+**Role:** Student
+
+**Goal:** Viewing labels and information cards anatomical structures that related
+
+**Benefit:** Learning the names, locations and functions of anatomical structures
+
+**Priority:** Must-have
+
+**Acceptance Criteria:**
+* AC1: The student should be able to view the label and information card that selected anatomical structure
+* AC2: The information card should include the name, location and function of the selected anatomical structure.
+* AC3: Labels and information cards should be readable in the VR environment.
+* AC4: The student should be able to open and close the information card and continue examining the anatomical model.
+
+### US-S08 – Access Multilingual Terminology
+
+**Role:** Student
+
+**Goal:** Accessing anatomical terminology in different languages
+
+**Benefit:** Learning the names of anatomical structures in different languages. Understanding the anatomical terminology used in educational materials.
+
+**Priority:** Must-have
+
+**Acceptance Criteria:**
+* AC1: The student should be able to access anatomical terminology in Turkish, English, Latin and Portuguese.
+* AC2: Anatomical terms should be correctly matched to the selected anatomical structure.
+* AC3: The student should be able to view anatomical terms on information cards.
+
+
+###  **US-S09 – Explore Pelvic Types and Diameters**
+
+
+###  **US-S10 – Complete Guided Learning Activities**
+
+
+
+###  **US-S11 – Access Assessment Mode**
+
+
+
+###  **US-S12 – Answer Questions on the 3D Model**
+
+
+
+###  **US-S13 – Receive Assessment Feedback**
+
+
+
+###  **US-S14 – View Pregnancy and Childbirth Animations**
+
+
+
+###  **US-S15 – Receive Guidance from AI Avatar**
 Role: Student
 
 Goal: Receiving clear visual and verbal guidance from the AI avatar while exploring the pelvic floor modules
@@ -255,7 +298,8 @@ AC2: When an anatomical structure is selected or a new module is started, the av
 
 AC3: All avatar animations (idle, speaking, pointing) are properly synchronized with the audio narration and displayed text.
 
-US-S16 – Ask Questions to AI Assistant
+
+###  **US-S16 – Ask Questions to AI Assistant**
 Role: Student
 
 Goal: Asking anatomical questions to the AI assistant during an active VR session
@@ -272,8 +316,8 @@ AC2: The Unity client successfully communicates with the FastAPI and ChromaDB ba
 
 AC3: The assistant explicitly informs the user when a question falls outside its indexed medical database instead of providing unverified information.
 
-US-S17 – Adjust VR Comfort Settings
-## 5.2. Instructor User Stories
+
+###  **US-S17 – Adjust VR Comfort Settings** 
 
 
 
