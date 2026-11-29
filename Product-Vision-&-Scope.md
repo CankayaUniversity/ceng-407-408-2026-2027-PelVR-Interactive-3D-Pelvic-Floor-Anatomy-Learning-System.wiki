@@ -410,45 +410,56 @@ To ensure accessibility and minimize VR-induced discomfort (cybersickness), PelV
 
 ###  **US-S14 – View Pregnancy and Childbirth Animations**
 
+**Role:** Student
+
+**Goal:** Receiving clear visual and verbal guidance from the AI avatar while exploring the pelvic floor modules
+
+**Benefit:** Navigating complex 3D anatomical structures and completing learning modules without feeling overwhelmed by information
+
+**Priority:** Must-have
+
+**Acceptance Criteria:**
+
+* AC1: The avatar is rendered and scaled appropriately within the peripheral VR workspace without negatively impacting the frame rate.
+* AC2: When an anatomical structure is selected or a new module is started, the avatar provides relevant contextual explanations.
+* AC3: All avatar animations (idle, speaking, pointing) are properly synchronized with the audio narration and displayed text.
 
 
 ###  **US-S15 – Receive Guidance from AI Avatar**
-Role: Student
+**Role:** Student
 
-Goal: Receiving clear visual and verbal guidance from the AI avatar while exploring the pelvic floor modules
+**Goal:** Asking anatomical questions to the AI assistant during an active VR session
 
-Benefit: Navigating complex 3D anatomical structures and completing learning modules without feeling overwhelmed by information
+**Benefit:** Getting immediate, accurate answers grounded in verified medical literature without leaving the simulation
 
-Priority: Must-have
+**Priority:** Must-have
 
-Acceptance Criteria:
+**Acceptance Criteria:**
 
-AC1: The avatar is rendered and scaled appropriately within the peripheral VR workspace without negatively impacting the frame rate.
-
-AC2: When an anatomical structure is selected or a new module is started, the avatar provides relevant contextual explanations.
-
-AC3: All avatar animations (idle, speaking, pointing) are properly synchronized with the audio narration and displayed text.
-
+* AC1: Students should be able to submit questions using either VR headset voice input (Speech-to-Text) or the virtual UI panel.
+* AC2: The Unity client successfully communicates with the FastAPI and ChromaDB backend to display a relevant answer within an acceptable response window.
+* AC3: The assistant explicitly informs the user when a question falls outside its indexed medical database instead of providing unverified information.
 
 ###  **US-S16 – Ask Questions to AI Assistant**
-Role: Student
 
-Goal: Asking anatomical questions to the AI assistant during an active VR session
+**Role:** Student
 
-Benefit: Getting immediate, accurate answers grounded in verified medical literature without leaving the simulation
+**Goal:** Adjust the comfort settings of the VR experience and take a break when needed.
 
-Priority: Must-have
+Benefit: Students can study without discomfort such as motion sickness or eye strain, and can stop or reduce discomfort at any time.
 
-Acceptance Criteria:
+**Priority:** Must-have
 
-AC1: Students should be able to submit questions using either VR headset voice input (Speech-to-Text) or the virtual UI panel.
+**Acceptance Criteria:**
 
-AC2: The Unity client successfully communicates with the FastAPI and ChromaDB backend to display a relevant answer within an acceptable response window.
-
-AC3: The assistant explicitly informs the user when a question falls outside its indexed medical database instead of providing unverified information.
-
-
-###  **US-S17 – Adjust VR Comfort Settings** 
+**AC1:** The settings menu can be opened from every room without leaving the current task, and settings can be changed during a session.
+**AC2:** The student can change at least the movement method, the turning method, the comfort option (for example, a reduced field of view while moving), the movement speed, the text size, the dominant hand and the volume.
+**AC3:** Default values favour comfort: the reduced field of view is on while walking, and turning is snap turning. The default movement method (walking or teleportation) is decided by the team after testing, and the student can change it in the first-use tutorial. 
+**AC4:** The student can choose seated or standing mode.
+**AC5:** A visible option lets the student pause and return to a calm neutral view at any time, and progress in the current task is kept.
+**AC6:** The application suggests a break after a session length defined by the team, and the student can dismiss the suggestion.
+**AC7:** Chosen settings are saved on the headset and applied automatically at the next start.
+**AC8:** The student can restore all settings to their default values with one action.
 
 
 ## 5.2. Instructor User Stories
