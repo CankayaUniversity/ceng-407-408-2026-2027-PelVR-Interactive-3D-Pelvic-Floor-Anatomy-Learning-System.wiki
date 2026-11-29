@@ -467,7 +467,24 @@ Benefit: Students can study without discomfort such as motion sickness or eye st
 
 
 
-### US-I01 Guide Students During VR Sessions (Berra)
+### US-I01 Guide Students During VR Sessions
+
+**Role:** Instructor
+
+**Goal:** Follow what a student is doing in VR and guide them during the session.
+
+**Benefit:** Instructors can support students' learning and help them quickly when they are stuck, without wearing a headset or needing technical knowledge.
+
+**Priority:** Should-have
+
+**Acceptance Criteria:**
+
+* AC1: The instructor can see the student's view on an external screen while the student is in the headset, using the headset's built-in casting or mirroring and no extra software.
+* AC2: The instructor can give verbal guidance during the session, and the student can still hear it. The student can lower application sounds if they interfere.
+* AC3: A one-page quick-start guide explains how to set up the headset, start a session, cast the view, choose a zone and end the session, and it includes steps for common problems such as lost tracking or a frozen view.
+* AC4: The names of zones and functions are the same in the application, the tutorial and the guide.
+* AC5: If the student feels unwell, the instructor can follow the guide to pause or stop the session, and the student's progress up to that point is kept.
+* AC6: In a usability test, a new instructor can set up and run a short session using only the quick-start guide, without help from the development team.
 
 ### US-I02 – Demonstrate Anatomical Structures
 
