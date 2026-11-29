@@ -109,13 +109,13 @@ Anatomical terminology will provided in Turkish, English, Latin and Portuguese. 
 
 
 ## 4.5. Guided Learning Activities and Gamification
-
+To transform passive observation into active learning, PelVR incorporates structured, curriculum-aligned learning tasks and gamified exercises. Depending on the selected learning objective, students are guided through interactive challenges such as locating specific pelvic floor muscles on the 3D model or reassembling disassembled anatomical components into their correct spatial positions like a 3D puzzle. Step-by-step on-screen prompts direct the learner throughout each task, while immediate visual and audio feedback confirms correct placements or gently corrects mistakes. This task-driven approach increases student engagement and reinforces retention.
 
 ## 4.6. Assessment and Feedback
-
+PelVR includes a dedicated Assessment Room designed to evaluate students' anatomical knowledge in a practical, interactive manner. Instead of relying solely on text-based multiple-choice tests, the system prompts students to answer questions directly on the 3D model by identifying and selecting targeted anatomical structures. Throughout the assessment, the system provides clear right/wrong feedback and tracks key performance metrics, including task accuracy and completion time. At the end of each session, a comprehensive performance summary is displayed to the student, highlighting mastered topics and areas that require further review.
 
 ## 4.7. Pregnancy and Childbirth-Related Anatomical Visualization
-
+Beyond static anatomy, PelVR visualizes dynamic anatomical and biomechanical changes associated with pregnancy and childbirth. Through educational animations and simplified clinical scenarios, students can observe how the pelvic floor muscles stretch and adapt during pregnancy and fetal descent. The visualization also illustrates subtle movements of the pelvic bones and joints—such as nutation and counternutation at the sacroiliac joints and widening of the pubic symphysis—that facilitate childbirth. Providing a clear visual representation of these physiological adaptations bridges the gap between theoretical anatomy and clinical midwifery practice.
 
 ## 4.9. AI-Powered Guide Avatar and Q&A
 **Overview**
@@ -263,23 +263,108 @@ Text Input: Choose from common pre-programmed questions or input a custom questi
 
 
 ###  **US-S09 – Explore Pelvic Types and Diameters**
+**Role:** Student
 
+**Goal: **Complete guided learning tasks, such as finding a named structure or placing the pelvic floor muscles in their correct positions.
+
+**Benefit:** Actively practise the course learning outcomes and get ready for the assessment.
+
+**Priority:** Must-have
+
+**Acceptance Criteria:**
+
+**AC1:** The student can see the list of available learning activities and start one from the Anatomy Laboratory.
+**AC2:** Each step of an activity displays an instruction that states what the student must do.
+**AC3: **In a "find the structure" task, selecting the requested structure is marked as correct; selecting any other structure is marked as incorrect and the student can try again.
+**AC4:** In the pelvic floor assembly task, a muscle released close to its correct position snaps into place and is marked as correct; a muscle released in a wrong position is marked as incorrect and can be placed again.
+**AC5:** When the activity is finished, a summary of points and completed steps is shown, and the student can repeat the activity or return to the Anatomy Laboratory.
 
 ###  **US-S10 – Complete Guided Learning Activities**
+**Role:** Student
 
+**Goal:** Enter the Assessment Room and start an assessment session.
 
+**Benefit:** Test their knowledge of pelvic anatomy in a structured way, separately from free exploration.
 
-###  **US-S11 – Access Assessment Mode**
+**Priority:** Must-have
 
+**Acceptance Criteria:**
 
+**AC1:** The student can reach the Assessment Room from the lobby menu.
 
-###  **US-S12 – Answer Questions on the 3D Model**
+**AC2:** Before the session starts, an instruction screen shows the number of questions, the question types and how to answer.
 
+**AC3:** When the student starts the session, questions are presented one at a time from the reviewed question bank.
 
+**AC4:** Labels and information cards are not available while an assessment session is in progress.
 
-###  **US-S13 – Receive Assessment Feedback**
+**AC5:** The student can leave the session at any time and return to the lobby; a session that was left early is shown as incomplete in the results.
 
+### US-S11 – Answer Questions on the 3D Model
 
+**Role:** Student
+
+**Goal:** Answer assessment questions by pointing at and selecting structures directly on the 3D pelvic model.
+
+**Benefit:** Show that they know where structures are in 3D, not only what they are called.
+
+**Priority:** Must-have
+
+**Acceptance Criteria:**
+
+**AC1:** For a "mark the structure" question, the question text is displayed and the 3D model is shown without labels.
+
+**AC2:** When the student points at a structure with the controller, that structure is highlighted before the answer is confirmed.
+
+**AC3:** The student can rotate the model to reach hidden structures before answering.
+
+**AC4:** The answer is recorded only after the student confirms the selection, and the system then moves to the feedback for that question.
+
+**AC5:** For a multiple choice question, the student can select exactly one option and confirm it as the answer.
+
+### US-S12 – Receive Assessment Feedback
+
+**Role:** Student
+
+**Goal:** Receive feedback on each answer and see the result of the assessment session.
+
+**Benefit:** Identify mistakes and weak topics to decide what to study next.
+
+**Priority:** Must-have
+
+**Acceptance Criteria:**
+
+**AC1:** Immediately after an answer is confirmed, the system shows whether it is correct or incorrect, using both colour and text.
+
+**AC2:** For an incorrect answer, the correct structure or option is highlighted together with a short explanation.
+
+**AC3:** For every question, the system records whether the answer was correct, the response time and the number of attempts.
+
+**AC4:** At the end of the session, the overall score, the results by topic and the total time are displayed.
+
+**AC5:** From the result screen, the student can review incorrect answers, start a new session or return to the lobby.
+
+### US-S13 – View Pregnancy and Childbirth Animations
+
+**Role:** Student
+
+**Goal:** Watch animations that show how the pelvis and pelvic floor change during pregnancy and childbirth.
+
+**Benefit:** Understand how bones, joints and pelvic floor muscles adapt during labour, which a static model cannot show.
+
+**Priority:** Should-have
+
+**Acceptance Criteria:**
+
+**AC1:** The student can select an animation from a list (e.g., sacrum and coccyx movement, passage of the fetal head through the pelvis, pelvic floor stretching).
+
+**AC2:** The student can play, pause and replay an animation and move forward or backward between its stages.
+
+**AC3:** The name of the current stage and the key structures are labelled during the animation.
+
+**AC4:** The student can view the animated model from different angles while the animation is paused or playing.
+
+**AC5:** In the simple scenario, at least one checkpoint question is asked and the student receives feedback on the answer.
 
 ###  **US-S14 – View Pregnancy and Childbirth Animations**
 
