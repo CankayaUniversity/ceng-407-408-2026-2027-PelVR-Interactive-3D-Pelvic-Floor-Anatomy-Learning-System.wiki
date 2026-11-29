@@ -2,9 +2,20 @@
 # 1. Overview
 
 ## 1.1. Purpose
+This document defines the vision, scope and features of PelVR, a virtual reality (VR) learning environment for pelvic floor anatomy. It is written by the project team for the project team, the academic advisors and the instructors who will review the content, so that everyone shares the same idea of what PelVR will and will not do.
+The document serves four main purposes. First, it states the vision of the project and the educational problem it addresses. Second, it sets the scope and lists the main features of the system. Third, it introduces the User Stories and Acceptance Criteria that follow. The User Stories describe what students and instructors need from the system, and the Acceptance Criteria define when each need is considered met. Together they guide development, because they turn the vision into concrete tasks, and they guide testing, because each criterion can be checked. Fourth, it sets the project boundaries, so that features outside the scope are not added by accident and the limited development time is spent on the learning outcomes that matter most.
 
 
 ## 1.2. Product Summary
+PelVR is a VR learning environment that helps students understand pelvic and pelvic floor anatomy. Many layered structures lie close together in the pelvis, and their 3D relationships are hard to see in textbook images, slides and a limited number of physical models. PelVR lets students look at these structures in 3D, from any angle and at life size, and practise identifying them in an interactive environment.
+
+PelVR is developed for nursing and midwifery students, and for the instructors who teach them. It runs on standalone VR headsets, so no separate computer is needed. Its content follows the learning outcomes of nursing and midwifery courses, such as identifying the pelvic bones and joints, pelvis types, pelvic diameters and pelvic floor muscles.
+
+The environment is set in a virtual hospital with separate zones for exploring anatomy, learning with guided activities, and assessment. Its main feature is an interactive, layered 3D pelvic model that includes the bones, joints and pelvic floor muscles. Students can rotate and zoom the model, show or hide layers, select single structures, and read their names and descriptions in Turkish, English and Latin. Information cards link selected structures to their role in pregnancy and birth.
+
+Students can then test and apply what they have learned through learning activities and assessment. These include recognising structures on the model, basic pelvic measurements, classifying pelvis types and short game tasks. Each task gives instant feedback and records the student's accuracy and time, so that students and instructors can see progress. As an optional feature, an AI assistant answers anatomy questions using only course material approved by the instructor, and shows the source of each answer.
+
+PelVR supports existing teaching materials and does not replace them. It does not replace lectures, textbooks, physical models or cadaver-based teaching, and it is not a clinical or surgical training tool.
 
 
 ---
@@ -12,19 +23,47 @@
 # 2. Product Vision
 
 ## 2.1. Vision Statement
-
+PelVR aims to make pelvic and pelvic floor anatomy easier to understand for nursing and midwifery students. It offers an interactive, layered 3D learning environment in virtual reality that supports existing courses and helps students see how the pelvic bones, joints and pelvic floor muscles fit together. 
 
 ## 2.2. Problem and Opportunity
+Pelvic and pelvic floor anatomy is difficult to learn because bones, joints, ligaments, muscle layers and organs lie on top of each other in a small space. Students must understand how these structures relate in three dimensions, because this knowledge is the basis for understanding how the fetal head passes through the pelvis and how the pelvic floor adapts during birth.
 
+Most teaching materials show these structures in two dimensions. Textbook images and slides flatten the layers and show the structures from a single viewpoint, so students must imagine depth and position on their own. Physical models add a third dimension, but they are limited in number, are usually static, and cannot show hidden layers or changes during birth. Cadaver teaching is powerful, but access can be limited by cost and availability. As a result, students often have to build the 3D picture in their heads, which is hard for a layered structure like the pelvic floor.
+
+VR offers an opportunity to address this problem. In a headset, students can look at a life-size pelvis from any angle, show or hide layers, and select single structures. They can repeat this as often as they need, at their own pace and in a safe setting. Research suggests that VR can help students understand 3D anatomy and is often comparable to traditional teaching, but its benefit depends on careful design and its evidence for the pelvis is still limited.
+
+Several VR and 3D tools already exist, so PelVR does not try to replace them. It differs from them in five ways:
+
+- **Pelvic focus.** General anatomy platforms cover the whole body, while PelVR concentrates on the pelvis and the pelvic floor and follows the learning outcomes of nursing and midwifery courses.
+- **Link to birth.** Information cards and short animations connect the structures to their role in pregnancy and birth.
+- **Active learning.** Recognition tasks, measurements and short game tasks give instant feedback, so students practise instead of only viewing.
+- **Turkish terminology.** Names and descriptions are available in Turkish, English and Latin.
+- **Source-grounded support.** The optional AI assistant answers only from course material approved by the instructor and shows its sources.
+
+PelVR also runs on standalone headsets, so it does not require a separate computer.
 
 ## 2.3. Value Proposition
-
-
 ### 2.3.1. For Students
+- **Easier understanding of 3D relationships.** Students can view the pelvis from any angle and see how bones, joints and muscles lie in relation to each other, instead of imagining it from flat images.
 
+- **Interactive, layered learning.** They can rotate and zoom the model, show or hide layers, and select single structures to read their names and descriptions in Turkish, English and Latin.
+
+- **Link to clinical meaning.** Information cards and short animations show why the structures matter in pregnancy and birth.
+
+- **Self-study and self-assessment.** Students can repeat the activities as often as they need, check their knowledge with recognition tasks and game tasks, and see their accuracy and time.
+
+- **Support while learning.** The optional AI assistant answers anatomy questions in plain language and shows where each answer comes from, so students can check it against the course material.
 
 ### 2.3.2. For Instructors
+- **Additional teaching material.** PelVR adds a 3D resource to existing lectures, textbooks and models. Instructors can use it for demonstration or let students use it on their own.
 
+- **Visualisation of complex relationships.** Instructors can show layered structures and their relationships directly in 3D, which is difficult with slides and static models.
+
+- **Activities aligned with learning outcomes.** Tasks and assessments follow the course learning outcomes, such as identifying pelvic bones and joints, pelvis types, pelvic diameters and pelvic floor muscles.
+
+- **Overview of student progress.** Recorded accuracy and time give instructors a view of where students struggle.
+
+- **Control over AI content.** The assistant uses only material that the instructor approves, so the instructor stays in charge of what students are told.
 
 ---
 
