@@ -461,14 +461,14 @@ To ensure accessibility and minimize VR-induced discomfort (cybersickness), PelV
 
 **Acceptance Criteria:**
 
-** AC1:** The settings menu can be opened from every room without leaving the current task, and settings can be changed during a session.
-** AC2:** The student can change at least the movement method, the turning method, the comfort option (for example, a reduced field of view while moving), the movement speed, the text size, the dominant hand and the volume.
-** AC3:** Default values favour comfort: the reduced field of view is on while walking, and turning is snap turning. The default movement method (walking or teleportation) is decided by the team after testing, and the student can change it in the first-use tutorial. 
-** AC4:** The student can choose seated or standing mode.
-** AC5:** A visible option lets the student pause and return to a calm neutral view at any time, and progress in the current task is kept.
-** AC6:** The application suggests a break after a session length defined by the team, and the student can dismiss the suggestion.
-** AC7:** Chosen settings are saved on the headset and applied automatically at the next start.
-** AC8:** The student can restore all settings to their default values with one action.
+* AC1: The settings menu can be opened from every room without leaving the current task, and settings can be changed during a session.
+* AC2: The student can change at least the movement method, the turning method, the comfort option (for example, a reduced field of view while moving), the movement speed, the text size, the dominant hand and the volume.
+* AC3: Default values favour comfort: the reduced field of view is on while walking, and turning is snap turning. The default movement method (walking or teleportation) is decided by the team after testing, and the student can change it in the first-use tutorial. 
+* AC4: The student can choose seated or standing mode.
+* AC5: A visible option lets the student pause and return to a calm neutral view at any time, and progress in the current task is kept.
+* AC6: The application suggests a break after a session length defined by the team, and the student can dismiss the suggestion.
+* AC7: Chosen settings are saved on the headset and applied automatically at the next start.
+* AC8: The student can restore all settings to their default values with one action.
 
 
 ## 5.2. Instructor User Stories
