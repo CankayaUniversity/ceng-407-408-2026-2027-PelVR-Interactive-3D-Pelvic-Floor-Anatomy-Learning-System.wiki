@@ -47,7 +47,8 @@ The secondary users are instructors in nursing and midwifery programmes. They ca
 **Modes of use:** PelVR supports two modes of use: (1) individual self-study, in which a student explores, practises and takes assessments at their own pace, and (2) instructor supervised sessions, in which small groups take turns with the available headsets while the instructor guides them. Sessions are planned to last about 20–25 minutes to limit fatigue and cybersickness.
 
 **Interaction:** Users interact through the VR controllers: pointing and pressing the trigger to select a structure or a menu item, holding the grip button to grab and move a structure and using the small joystick on the controller to jump to another spot in the room or to turn left and right. The same actions are used in every area of the virtual hospital so that students only need to learn them once.
-General usage flow: A typical session follows the steps below:
+
+**General usage flow:** A typical session follows the steps below:
 
 **1.** The student puts on the headset and starts PelVR, arriving in the lobby of the virtual hospital.
 
@@ -58,6 +59,7 @@ General usage flow: A typical session follows the steps below:
 **4.** The student completes the chosen activity and receives feedback.
 
 **5.** The student returns to the lobby to choose another area or ends the session and removes the headset.
+
 
 ## 3.3. Assumptions and Constraints
 ### 3.3.1.Assumptions
@@ -112,12 +114,12 @@ Anatomical terminology will provided in Turkish, English, Latin and Portuguese. 
 To transform passive observation into active learning, PelVR incorporates structured, curriculum-aligned learning tasks and gamified exercises. Depending on the selected learning objective, students are guided through interactive challenges such as locating specific pelvic floor muscles on the 3D model or reassembling disassembled anatomical components into their correct spatial positions like a 3D puzzle. Step-by-step on-screen prompts direct the learner throughout each task, while immediate visual and audio feedback confirms correct placements or gently corrects mistakes. This task-driven approach increases student engagement and reinforces retention.
 
 ## 4.6. Assessment and Feedback
-PelVR includes a dedicated Assessment Room designed to evaluate students' anatomical knowledge in a practical, interactive manner. Instead of relying solely on text-based multiple-choice tests, the system prompts students to answer questions directly on the 3D model by identifying and selecting targeted anatomical structures. Throughout the assessment, the system provides clear right/wrong feedback and tracks key performance metrics, including task accuracy and completion time. At the end of each session, a comprehensive performance summary is displayed to the student, highlighting mastered topics and areas that require further review.
+PelVR includes a dedicated Assessment Room designed to evaluate students' anatomical knowledge in a practical, interactive manner. Instead of relying solely on text-based multiple-choice tests, the system prompts students to answer questions directly on the 3D model by identifying and selecting targeted anatomical structures. Throughout the assessment, the system provides clear right/wrong feedback and tracks key performance metrics, including task accuracy and completion time. At the end of each session, a comprehensive performance summary is displayed to the student, highlighting mastered topics and areas that require further review. 
 
 ## 4.7. Pregnancy and Childbirth-Related Anatomical Visualization
-Beyond static anatomy, PelVR visualizes dynamic anatomical and biomechanical changes associated with pregnancy and childbirth. Through educational animations and simplified clinical scenarios, students can observe how the pelvic floor muscles stretch and adapt during pregnancy and fetal descent. The visualization also illustrates subtle movements of the pelvic bones and joints—such as nutation and counternutation at the sacroiliac joints and widening of the pubic symphysis—that facilitate childbirth. Providing a clear visual representation of these physiological adaptations bridges the gap between theoretical anatomy and clinical midwifery practice.
+Beyond static anatomy, PelVR visualizes dynamic anatomical and biomechanical changes associated with pregnancy and childbirth. Through educational animations and simplified clinical scenarios, students can observe how the pelvic floor muscles stretch and adapt during pregnancy and fetal descent. The visualization also illustrates subtle movements of the pelvic bones and joints—such as nutation and counternutation at the sacroiliac joints and widening of the pubic symphysis—that facilitate childbirth. Providing a clear visual representation of these physiological adaptations bridges the gap between theoretical anatomy and clinical midwifery practice. 
 
-## 4.9. AI-Powered Guide Avatar and Q&A
+## 4.8. AI-Powered Guide Avatar and Q&A
 **Overview**
 
 PelVR combines an avatar virtual guide in the scene with a RAG (Retrieval-Augmented Generation) pipeline to meet the need of moving from a passive 3D model inspection to an active guided learning experience. This module leverages a Python FastAPI backend and ChromaDB vector store to deliver contextual explanations of pelvic floor structures and answer user questions with trusted pelvic floor anatomical literature.
