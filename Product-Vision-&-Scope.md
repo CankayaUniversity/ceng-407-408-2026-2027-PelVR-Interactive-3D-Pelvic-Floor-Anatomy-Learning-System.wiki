@@ -115,6 +115,7 @@ Validated information base: all anatomical textbooks, lecture materials, and cli
 **Scope of educational content and medical liability:** the AI assistant system shall function solely as an educational study aid. The system shall be limited to the scope defined in the user prompts and vector retrieval thresholds to prevent providing clinical diagnoses, treatment plans, patient specific medical advice etc.
 
 **Development timeline:** development of avatar animations, lip syncing and anatomical sub structures are subject to the academic semester timeline and available team resources.
+
 ---
 
 # 4. Main Features
@@ -186,6 +187,7 @@ Text Input: Choose from common pre-programmed questions or input a custom questi
 ## 4.9. Basic UI and Comfort Settings
 
 To ensure accessibility and minimize VR-induced discomfort (cybersickness), PelVR provides a user-friendly interface paired with customizable comfort settings. The UI relies on clean, legible panels and ergonomic placement within the user's comfortable viewing zone. For movement and orientation, students can choose between continuous locomotion or comfort-focused options such as point-and-click teleportation and snap turning. Additionally, the environment supports seated usage with adjustable height calibration, enabling students to complete all exploration, puzzle, and Q&A activities comfortably regardless of physical space constraints or prior VR experience.
+
 ---
 
 # 5. User Stories
