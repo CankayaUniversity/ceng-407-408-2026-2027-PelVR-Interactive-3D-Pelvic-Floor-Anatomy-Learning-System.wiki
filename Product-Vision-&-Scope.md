@@ -12,7 +12,7 @@ PelVR is a VR learning environment that helps students understand pelvic and pel
 
 PelVR is developed for nursing and midwifery students, and for the instructors who teach them. It runs on standalone VR headsets, so no separate computer is needed. Its content follows the learning outcomes of nursing and midwifery courses, such as identifying the pelvic bones and joints, pelvis types, pelvic diameters and pelvic floor muscles.
 
-The environment is set in a virtual hospital with separate zones for exploring anatomy, learning with guided activities, and assessment. Its main feature is an interactive, layered 3D pelvic model that includes the bones, joints and pelvic floor muscles. Students can rotate and zoom the model, show or hide layers, select single structures, and read their names and descriptions in Turkish, English and Latin. Information cards link selected structures to their role in pregnancy and birth.
+The environment is set in a virtual hospital with separate zones for exploring anatomy, learning with guided activities, and assessment. Its main feature is an interactive, layered 3D pelvic model that includes the bones, joints and pelvic floor muscles. Students can rotate and zoom the model, show or hide layers, select single structures, and read their names and descriptions in Turkish, English, Portuguese and Latin. Information cards link selected structures to their role in pregnancy and birth.
 
 Students can then test and apply what they have learned through learning activities and assessment. These include recognising structures on the model, basic pelvic measurements, classifying pelvis types and short game tasks. Each task gives instant feedback and records the student's accuracy and time, so that students and instructors can see progress. As an optional feature, an AI assistant answers anatomy questions using only course material approved by the instructor, and shows the source of each answer.
 
@@ -38,7 +38,7 @@ Several VR and 3D tools already exist, so PelVR does not try to replace them. It
 - **Pelvic focus.** General anatomy platforms cover the whole body, while PelVR concentrates on the pelvis and the pelvic floor and follows the learning outcomes of nursing and midwifery courses.
 - **Link to birth.** Information cards and short animations connect the structures to their role in pregnancy and birth.
 - **Active learning.** Recognition tasks, measurements and short game tasks give instant feedback, so students practise instead of only viewing.
-- **Turkish terminology.** Names and descriptions are available in Turkish, English and Latin.
+- **Multilingual terminology.** Names and descriptions are available in Turkish, English, Portuguese and Latin.
 - **Source-grounded support.** The optional AI assistant answers only from course material approved by the instructor and shows its sources.
 
 PelVR also runs on standalone headsets, so it does not require a separate computer.
@@ -47,7 +47,7 @@ PelVR also runs on standalone headsets, so it does not require a separate comput
 ### 2.3.1. For Students
 - **Easier understanding of 3D relationships.** Students can view the pelvis from any angle and see how bones, joints and muscles lie in relation to each other, instead of imagining it from flat images.
 
-- **Interactive, layered learning.** They can rotate and zoom the model, show or hide layers, and select single structures to read their names and descriptions in Turkish, English and Latin.
+- **Interactive, layered learning.** They can rotate and zoom the model, show or hide layers, and select single structures to read their names and descriptions in Turkish, English, Portuguese and Latin.
 
 - **Link to clinical meaning.** Information cards and short animations show why the structures matter in pregnancy and birth.
 
@@ -102,15 +102,15 @@ The secondary users are instructors in nursing and midwifery programmes. They ca
 
 
 ## 3.3. Assumptions and Constraints
-### 3.3.1.Assumptions
+### 3.3.1. Assumptions
 
-**Availability of hardware:** students utilizing virtual reality hardware (Meta Quest 2/3 or PCVR capable systems) will have compatible hardware to utilize the software, and sufficient physical space to engage in a safe interaction with the three-dimensional model environment. 
+**Availability of hardware:** Students utilizing virtual reality hardware (Meta Quest 2/3 or PCVR capable systems) will have compatible hardware to utilize the software, and sufficient physical space to engage in a safe interaction with the three-dimensional model environment. 
 
-**Connectivity to network: **the vr client will operate in a stable internet or local area network (lan), to enable communication between the external python FastAPI backend and chromadb vector database. 
+**Connectivity to network:** The vr client will operate in a stable internet or local area network (lan), to enable communication between the external python FastAPI backend and chromadb vector database. 
 
-**Vr basic literacy:** students will have basic knowledge of standard vr controller input functions (pointing, grabbing, menu navigation) or students will be able to quickly learn through the initial on boarding features provided. 
+**Vr basic literacy:** Students will have basic knowledge of standard vr controller input functions (pointing, grabbing, menu navigation) or students will be able to quickly learn through the initial on boarding features provided. 
 
-**Validated information base:** all anatomical textbooks, lecture materials, and clinical guideline information entered into chromadb is valid and up-to-date; peer reviewed; properly formatted and deployed. 
+**Validated information base:** All anatomical textbooks, lecture materials, and clinical guideline information entered into chromadb is valid and up-to-date; peer reviewed; properly formatted and deployed. 
 
 ### 3.3.2. Constraints
 **Budgetary constrictions of standalone mobile chip set based VR systems:** due to budgetary constraints associated with the number of polygons used in Blender mode modeling of the pelvic floor anatomy, there are significant limits placed on polygon counts, texture resolution, and draw call quantities that exist on these systems. These restrictions also limit the amount of natural language processing (nlp) and vector search processing that may occur on the headset itself. Therefore all nlp and vector search processes must be executed remotely at the FastAPI server.
@@ -171,7 +171,7 @@ PelVR combines an avatar virtual guide in the scene with a RAG (Retrieval-Augmen
 
 **Functional Requirements**
 
-**FR-4.9.1 (Avatar Presence and States): **The Unity VR environment will display a 3D guide Avatar in the user's peripheral workspace, but not blocking a central view of the pelvic floor model. The avatar will smoothly move between simple animation poses: Holding, Listening, Speaking, Pointing.
+**FR-4.9.1 (Avatar Presence and States):** The Unity VR environment will display a 3D guide Avatar in the user's peripheral workspace, but not blocking a central view of the pelvic floor model. The avatar will smoothly move between simple animation poses: Holding, Listening, Speaking, Pointing.
 
 Avatars shall pre-structure and offer short audio and textual introductions regarding spatial relationships and functional roles when a user enters a particular learning module, or clicks on a specific anatomical structure (e.g., levator ani, obturator internus, pudendal nerve, or pelvic ligaments).
 
@@ -228,7 +228,7 @@ To ensure accessibility and minimize VR-induced discomfort (cybersickness), PelV
 
 **Benefit:** Understanding the shapes, locations and spatial relationships of anatomical structures
 
-**Priority:** Must-Have
+**Priority:** Must-have
 
 **Acceptance Criteria:**
 * AC1: Student should be able to access the 3D pelvic model in the anatomy laboratory.
@@ -417,7 +417,7 @@ To ensure accessibility and minimize VR-induced discomfort (cybersickness), PelV
 * AC4: The student can view the animated model from different angles while the animation is paused or playing.
 * AC5: In the simple scenario, at least one checkpoint question is asked and the student receives feedback on the answer.
 
-###  **US-S14 – Receive Guidance from AI Avatar**
+### US-S14 – Receive Guidance from AI Avatar
 
 **Role:** Student
 
@@ -434,7 +434,7 @@ To ensure accessibility and minimize VR-induced discomfort (cybersickness), PelV
 * AC3: All avatar animations (idle, speaking, pointing) are properly synchronized with the audio narration and displayed text.
 
 
-###  **US-S15 – Ask Questions to AI Assistant**
+### US-S15 – Ask Questions to AI Assistant
 **Role:** Student
 
 **Goal:** Asking anatomical questions to the AI assistant during an active VR session
@@ -449,26 +449,26 @@ To ensure accessibility and minimize VR-induced discomfort (cybersickness), PelV
 * AC2: The Unity client successfully communicates with the FastAPI and ChromaDB backend to display a relevant answer within an acceptable response window.
 * AC3: The assistant explicitly informs the user when a question falls outside its indexed medical database instead of providing unverified information.
 
-###  **US-S16 – Adjust VR Comfort Settings**
+### US-S16 – Adjust VR Comfort Settings
 
 **Role:** Student
 
 **Goal:** Adjust the comfort settings of the VR experience and take a break when needed.
 
-Benefit: Students can study without discomfort such as motion sickness or eye strain, and can stop or reduce discomfort at any time.
+**Benefit:** Students can study without discomfort such as motion sickness or eye strain, and can stop or reduce discomfort at any time.
 
 **Priority:** Must-have
 
 **Acceptance Criteria:**
 
-**AC1:** The settings menu can be opened from every room without leaving the current task, and settings can be changed during a session.
-**AC2:** The student can change at least the movement method, the turning method, the comfort option (for example, a reduced field of view while moving), the movement speed, the text size, the dominant hand and the volume.
-**AC3:** Default values favour comfort: the reduced field of view is on while walking, and turning is snap turning. The default movement method (walking or teleportation) is decided by the team after testing, and the student can change it in the first-use tutorial. 
-**AC4:** The student can choose seated or standing mode.
-**AC5:** A visible option lets the student pause and return to a calm neutral view at any time, and progress in the current task is kept.
-**AC6:** The application suggests a break after a session length defined by the team, and the student can dismiss the suggestion.
-**AC7:** Chosen settings are saved on the headset and applied automatically at the next start.
-**AC8:** The student can restore all settings to their default values with one action.
+** AC1:** The settings menu can be opened from every room without leaving the current task, and settings can be changed during a session.
+** AC2:** The student can change at least the movement method, the turning method, the comfort option (for example, a reduced field of view while moving), the movement speed, the text size, the dominant hand and the volume.
+** AC3:** Default values favour comfort: the reduced field of view is on while walking, and turning is snap turning. The default movement method (walking or teleportation) is decided by the team after testing, and the student can change it in the first-use tutorial. 
+** AC4:** The student can choose seated or standing mode.
+** AC5:** A visible option lets the student pause and return to a calm neutral view at any time, and progress in the current task is kept.
+** AC6:** The application suggests a break after a session length defined by the team, and the student can dismiss the suggestion.
+** AC7:** Chosen settings are saved on the headset and applied automatically at the next start.
+** AC8:** The student can restore all settings to their default values with one action.
 
 
 ## 5.2. Instructor User Stories
@@ -518,7 +518,7 @@ PelVR's current version contains the following features and components:
 
 **3D Pelvic Floor Visualization:** 3D models of female pelvic floor with bones, multiple layers of muscles, ligaments, nerves, and blood vessels modeled in Blender and optimized for Unity VR.
 
-**Interactive Model Manipulation: **Core VR interactions such as grabbing, 360-degree rotation, scaling and resetting views, as well as hiding/isolating specific layers of anatomy.
+**Interactive Model Manipulation:** Core VR interactions such as grabbing, 360-degree rotation, scaling and resetting views, as well as hiding/isolating specific layers of anatomy.
 
 **Anatomical Labeling and Inspection:** Interactive selection of structures to view names, attachments, inner- vations, and clinical relevance.
 
@@ -533,7 +533,7 @@ The following items are not included in the scope of the current project to keep
 
 **Clinical and Diagnostic Applications:** Importing patient-specific DICOM/MRI/CT scans to be reconstructed in three dimensions or using the AI assistant to aid clinical decision making.
 
-**Multi-User / Multiplayer Sessions: **Synchronous networked classrooms, voice chat with several students, or live classroom sessions with an instructor and students in VR.
+**Multi-User / Multiplayer Sessions:** Synchronous networked classrooms, voice chat with several students, or live classroom sessions with an instructor and students in VR.
 
 **Full-Body Human Anatomy:** Anatomical regions not associated with the PF (e.g., complex of the upper or lower extremity, or thorax or cranial systems).
 
@@ -541,6 +541,13 @@ The following items are not included in the scope of the current project to keep
 
 ## 6.3. Future Work
 
+While the initial release of PelVR focuses on core anatomical visualization and AI-assisted Q&A, future iterations of the platform may expand to include the following capabilities:
+
+**Multi-User Collaborative VR Classrooms:** Implementing networked multiplayer sessions that allow instructors to host live virtual anatomy labs, guide multiple students simultaneously, and share real-time annotations inside the VR environment.
+
+**Dynamic Physiological and Biomechanical Simulations:** Integrating real-time animations of pelvic floor dynamics, such as muscle contractions, relaxation phases, and biomechanical responses during respiration or intra-abdominal pressure changes.
+
+**Instructor Content Management Portal:** Developing a dedicated web-based dashboard that enables educators to upload new medical literature, manage ChromaDB knowledge collections, and customize self-assessment quizzes without requiring backend administration.
 
 ---
 
