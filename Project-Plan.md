@@ -98,6 +98,6 @@ CENG 408 deadlines will be added when the spring calendar is announced.
 
 ## 7. Project Monitoring
 
-Progress will be reviewed in weekly team and supervisor meetings. Tasks, dependencies and changes will be tracked in the team workspace and GitHub. Completed work will be supported by relevant commits, demonstrations, tests or documentation. VR headset testing and anatomical validation will be conducted throughout development. The Project Plan will be revised during CENG 408 as necessary.
+Progress will be reviewed in weekly team and supervisor meetings. The team follows an Agile approach with two-week sprints. Each sprint starts with a planning meeting and ends with a short demo and retrospective. Tasks, dependencies and changes will be tracked in the team workspace and GitHub. Completed work will be supported by relevant commits, demonstrations, tests or documentation. VR headset testing and anatomical validation will be conducted throughout development. The Project Plan will be revised during CENG 408 as necessary.
 
 *The schedule is a proposed planning baseline. Historical start dates are approximate; official CENG 407 deadlines are listed in Section 5, and other future dates are internal targets; and individual responsibilities are subject to team review. Pilot participation requires the applicable ethics approval and access to participants.*
