@@ -6,7 +6,7 @@
 
 ## 1. Project Overview
 
-PelVR aims to develop an interactive virtual reality learning environment for nursing and midwifery students. Within a virtual hospital environment, users will explore a layered 3D pelvic anatomy model, participate in guided learning activities, observe selected pregnancy- and labour-related anatomical changes, and complete interactive assessments. An AI-supported guide and question-answering system will provide assistance based on instructor-approved learning materials.
+PelVR aims to develop an interactive virtual reality learning environment for nursing and midwifery students. Within a virtual hospital environment, users will explore a layered 3D pelvic anatomy model, participate in guided learning activities, observe selected pregnancy- and labour-related anatomical changes, and complete interactive assessments. An AI-supported guide and question-answering system will provide assistance based on instructor-approved learning materials.The virtual hospital has four rooms: a Lobby, an Anatomy Lab, a Treatment Room and an Assessment Room. The AI assistant is not a separate room; it is a tool that can be used in every room.
 
 ## 2. Team Members and Responsibilities
 
